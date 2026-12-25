@@ -1,77 +1,194 @@
-# HelpDesk RAG
 
-Proyecto desarrollado para el curso de Aplicaciones Distribuidas I.
+# HelpDesk RAG – Primer avance
+
+Proyecto desarrollado por el Grupo 02 para el curso de Aplicaciones Distribuidas I de la Universidad Nacional del Santa.
 
 ## Descripción
 
 HelpDesk RAG es una aplicación web orientada a la gestión de tickets de soporte TI.
 
-Durante el primer avance se desarrollará un prototipo funcional que permita registrar y consultar tickets utilizando una base de datos MySQL.
+Durante el primer avance se desarrolló un prototipo navegable conectado a una base de datos MySQL, que permite registrar, consultar y visualizar incidencias de soporte tecnológico.
 
-En los siguientes avances se incorporará progresivamente una base de conocimiento y un mecanismo de inteligencia artificial basado en Retrieval-Augmented Generation (RAG).
-
-## Tecnologías
+## Tecnologías utilizadas
 
 - PHP
+- PDO (PHP Data Objects)
 - HTML5
 - CSS3
 - JavaScript
 - MySQL
-- Git / GitHub
+- XAMPP
+- Git y GitHub
 
 ## Funcionalidades del primer avance
 
-El prototipo del Avance 01 deberá permitir:
+- Visualización del dashboard.
+- Pantalla de inicio de sesión.
+- Registro de tickets.
+- Persistencia de información en MySQL.
+- Consulta de tickets registrados.
+- Visualización del detalle de un ticket.
+- Consulta de la base de conocimiento.
+- Visualización de indicadores y registros de auditoría.
 
-- Navegar por las pantallas principales.
-- Acceder a la pantalla de inicio o panel.
-- Visualizar la pantalla de login.
-- Registrar un nuevo ticket.
-- Guardar el ticket en MySQL.
-- Consultar los tickets registrados.
-- Visualizar el detalle de un ticket.
-- Acceder a la pantalla inicial de base de conocimiento.
+## Estructura del proyecto
 
-## Pantallas principales
+El código correspondiente al primer avance se encuentra en:
 
-- Inicio / Panel
-- Login
-- Nuevo Ticket
-- Lista de Tickets
-- Detalle de Ticket
-- Base de Conocimiento
+`GRUPO_02/Avance_U1/`
+
+```text
+Avance_U1/
+├── assets/
+├── config/
+│   └── database.php
+├── database/
+│   └── DataBase.sql
+├── src/
+│   ├── config/
+│   │   └── db.php
+│   ├── includes/
+│   ├── index.php
+│   ├── login.php
+│   ├── nuevo_ticket.php
+│   ├── tickets.php
+│   ├── detalle_ticket.php
+│   └── base_conocimiento.php
+└── README.md
+```
 
 ## Base de datos
 
-Las tablas principales definidas para el prototipo son:
+La base de datos se denomina `helpdesk_rag_db` y está conformada por 13 tablas:
 
-- usuarios
-- categorias
-- tickets
-- comentarios
-- documentos_conocimiento
+1. roles
+2. usuarios
+3. servicios
+4. categorias
+5. prioridades
+6. estados
+7. tickets
+8. ticket_evidencias
+9. ticket_seguimiento
+10. ticket_historial
+11. base_conocimiento
+12. asistente_rag_evaluaciones
+13. auditoria
 
-## Organización del código
+El script SQL se encuentra en:
 
-El código correspondiente al primer avance se encuentra dentro de:
+`database/DataBase.sql`
 
-`GRUPO_02/Avance_01/`
+Este archivo contiene la estructura de la base de datos y los datos iniciales utilizados para la demostración del prototipo.
 
-La estructura será organizada de la siguiente manera:
+## Requisitos de instalación
 
-- `src/` → código PHP del prototipo.
-- `assets/` → archivos CSS, JavaScript e imágenes utilizadas por la interfaz.
-- `config/` → configuración y conexión con MySQL.
-- `database/` → script SQL de creación de la base de datos.
+- XAMPP instalado.
+- Apache y MySQL.
+- PHP con la extensión PDO MySQL habilitada.
+- Navegador web.
+- Git (opcional, si se descarga el repositorio como ZIP).
 
-## Ejecución
+## Instalación y ejecución
 
-Las instrucciones definitivas de instalación y ejecución se actualizarán cuando se complete la integración entre la interfaz web y MySQL.
+### 1. Descargar el proyecto
 
-Para el primer avance se utilizará un entorno local con PHP y MySQL.
+Clonar el repositorio mediante Git:
+
+```bash
+git clone https://github.com/Jean040206/helpdesk-rag-aplicaciones-distribuidas.git
+```
+
+También es posible descargar el repositorio como archivo ZIP.
+
+### 2. Copiar el proyecto a XAMPP
+
+Copiar la carpeta `Avance_U1` dentro del directorio `htdocs` de XAMPP.
+
+```text
+C:\xampp\htdocs\Avance_U1\
+```
+
+### 3. Iniciar los servicios
+
+Abrir el panel de control de XAMPP e iniciar:
+
+- Apache.
+- MySQL.
+
+### 4. Importar la base de datos
+
+Ingresar a phpMyAdmin:
+
+http://localhost/phpmyadmin/
+
+Importar el archivo:
+
+`database/DataBase.sql`
+
+Verificar que se haya creado la base de datos `helpdesk_rag_db` con sus 13 tablas.
+
+### 5. Configurar la conexión
+
+Revisar el archivo:
+
+`config/database.php`
+
+Los parámetros utilizados en el entorno local de demostración son:
+
+- Servidor: 127.0.0.1
+- Base de datos: helpdesk_rag_db
+- Usuario: root
+- Contraseña: vacía
+- Codificación: utf8mb4
+
+Estos valores deben ajustarse según la configuración del entorno local.
+
+No se deben utilizar ni publicar credenciales reales en el repositorio.
+
+### 6. Ejecutar la aplicación
+
+Abrir el navegador e ingresar a:
+
+http://localhost/Avance_U1/src/
+
+### 7. Verificar el funcionamiento
+
+Para comprobar el funcionamiento del prototipo:
+
+1. Acceder al dashboard.
+2. Ingresar a la pantalla de registro de tickets.
+3. Completar los campos requeridos.
+4. Registrar un ticket.
+5. Consultar el ticket desde la bandeja.
+6. Verificar su persistencia en la tabla `tickets` mediante phpMyAdmin.
+
+## Limitaciones del primer avance
+
+El prototipo corresponde a una versión inicial destinada a comprobar la navegación, conexión PHP–MySQL y persistencia de información.
+
+La sesión de demostración utiliza un usuario predeterminado.
+
+La integración real con un modelo de lenguaje todavía no forma parte de este avance.
 
 ## Estado del proyecto
 
-Primer avance - Semana 6.
+Primer avance – Semana 6.
 
-Actualmente el objetivo principal es disponer de un prototipo navegable conectado a MySQL que permita registrar y consultar tickets.
+Prototipo web navegable con persistencia de información en MySQL.
+
+## Integrantes – Grupo 02
+
+- Flores Vásquez, Walter Jeanpierre.
+- Prado Rímac, Dastin Joel.
+- Chávez Huingo, Luis Angel.
+- Salinas Pinedo, Carlos Yampier.
+- Olortigue Gil, Sander Sleyther.
+
+## Información académica
+
+- Universidad: Universidad Nacional del Santa.
+- Escuela: Ingeniería de Sistemas e Informática.
+- Curso: Aplicaciones Distribuidas I.
+- Docente: Dr. Mirko Manrique Ronceros.
+
