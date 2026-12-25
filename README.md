@@ -3,7 +3,6 @@
 Repositorio local del proyecto **HelpDesk RAG: Plataforma web para gestión inteligente de tickets y soporte TI**, correspondiente al curso Aplicaciones Distribuidas I (Tercer Avance / Trabajo Final, Semana 16).
 
 **Sitio público U3:** <https://u3-helpdeskrag.infinityfree.me/login>  
-**Entrega final:** `PRODUCTO/Entregas/U3/` y copia limpia `PRODUCTO/Respaldos/despliegue/HelpDesRAG_ENTREGA_LIMPIA.zip`.
 
 ## Estructura
 
