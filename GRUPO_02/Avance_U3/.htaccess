@@ -1,0 +1,10 @@
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+
+    # Bloquear acceso web directo a archivos sensibles (.env, composer, git, artisan)
+    RewriteRule ^(\.env|composer\.json|composer\.lock|package\.json|artisan|\.git) - [F,L]
+
+    # Redirigir todas las peticiones hacia la carpeta public/
+    RewriteCond %{REQUEST_URI} !^/public/
+    RewriteRule ^(.*)$ /public/$1 [L,QSA]
+</IfModule>

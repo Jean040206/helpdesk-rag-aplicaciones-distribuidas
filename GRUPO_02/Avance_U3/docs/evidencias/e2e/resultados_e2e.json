@@ -1,0 +1,100 @@
+{
+  "resultado": "ok",
+  "generado_en": "2026-12-25T17:26:07.568Z",
+  "duracion_ms": 90613,
+  "base_url": "http://127.0.0.1:53307",
+  "base_datos": "helpdesk_rag_db_e2e",
+  "ticket": {
+    "id": 4,
+    "codigo": "TKT-2026-0004"
+  },
+  "verificaciones_seguridad": {
+    "post_sin_csrf_http": 419,
+    "acceso_admin_solicitante_http": 403
+  },
+  "stub_gemini_llamadas": 1,
+  "errores_javascript": [],
+  "pasos": [
+    {
+      "paso": "Preparar base de datos aislada de E2E",
+      "hora": "2026-12-25T17:24:36.959Z"
+    },
+    {
+      "paso": "Base de datos E2E migrada y sembrada",
+      "hora": "2026-12-25T17:25:20.798Z"
+    },
+    {
+      "paso": "Servidor Laravel activo en http://127.0.0.1:53307",
+      "hora": "2026-12-25T17:25:31.448Z"
+    },
+    {
+      "paso": "Login de solicitante",
+      "hora": "2026-12-25T17:25:37.879Z"
+    },
+    {
+      "paso": "Ticket creado por solicitante: TKT-2026-0004",
+      "hora": "2026-12-25T17:25:39.863Z"
+    },
+    {
+      "paso": "Verificados CSRF (419) y control de rol (403) en el servidor real",
+      "hora": "2026-12-25T17:25:41.051Z"
+    },
+    {
+      "paso": "Supervisor asignó técnico y prioridad",
+      "hora": "2026-12-25T17:25:43.858Z"
+    },
+    {
+      "paso": "Recomendación RAG generada mediante stub local (1 llamada(s))",
+      "hora": "2026-12-25T17:25:50.437Z"
+    },
+    {
+      "paso": "Sugerencias RAG aplicadas al ticket y decisión Aceptada registrada",
+      "hora": "2026-12-25T17:25:51.798Z"
+    },
+    {
+      "paso": "Técnico avanzó el ticket a En Proceso y Resuelto",
+      "hora": "2026-12-25T17:25:57.592Z"
+    },
+    {
+      "paso": "Solicitante cerró el ticket resuelto",
+      "hora": "2026-12-25T17:25:59.900Z"
+    },
+    {
+      "paso": "Búsqueda y detalle de artículo en base de conocimiento",
+      "hora": "2026-12-25T17:26:02.489Z"
+    },
+    {
+      "paso": "Administrador registró un servicio en el catálogo",
+      "hora": "2026-12-25T17:26:03.617Z"
+    },
+    {
+      "paso": "Auditoría filtrada por acción APLICAR_SUGERENCIAS_RAG",
+      "hora": "2026-12-25T17:26:04.663Z"
+    },
+    {
+      "paso": "Historial de evaluaciones RAG muestra la evaluación del ticket",
+      "hora": "2026-12-25T17:26:04.852Z"
+    },
+    {
+      "paso": "Revisión móvil (390x844): dashboard sin desbordamiento horizontal",
+      "hora": "2026-12-25T17:26:06.806Z"
+    },
+    {
+      "paso": "Revisión básica de accesibilidad del login (lang, labels, botón con nombre)",
+      "hora": "2026-12-25T17:26:07.568Z"
+    }
+  ],
+  "capturas": [
+    "01_dashboard_solicitante.png",
+    "02_ticket_creado.png",
+    "03_asignacion_supervisor.png",
+    "04_rag_generado.png",
+    "05_sugerencias_aplicadas.png",
+    "06_ticket_resuelto.png",
+    "07_kb_busqueda.png",
+    "08_servicio_creado.png",
+    "09_auditoria_filtrada.png",
+    "10_dashboard_movil.png"
+  ],
+  "nota": "Prueba determinista: Gemini se sustituye por un stub HTTP local; no se consume la API real."
+}

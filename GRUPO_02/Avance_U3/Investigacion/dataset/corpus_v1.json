@@ -1,0 +1,190 @@
+{
+  "version": "1.0.0",
+  "nombre": "Corpus sintético de evaluación HelpDesk RAG U3",
+  "descripcion": "18 artículos de base de conocimiento creados para el experimento comparativo U3: 3 por cada servicio y categoría del catálogo. No sustituyen la base de conocimiento operativa ni los manuales públicos importados.",
+  "licencia": "CC0-1.0",
+  "autoria": "Equipo GRUPO_02 - HelpDesk RAG, creado para el Avance U3",
+  "fecha": "2026-12-20",
+  "articulos": [
+    {
+      "codigo_articulo": "KB-EVAL-001",
+      "servicio_codigo": "SRV-SIS",
+      "categoria": "Acceso y Credenciales Incorrectas",
+      "tipo_documento": "Procedimiento",
+      "titulo": "Desbloqueo de cuenta del Sistema Académico por intentos fallidos",
+      "sintomas_problema": "El usuario ingresa su usuario y contraseña en el Sistema Académico y recibe el mensaje de credenciales incorrectas o cuenta bloqueada tras varios intentos fallidos.",
+      "pasos_solucion": "1. Ingresar al módulo de Seguridad del Sistema Académico.\n2. Verificar que el contador de intentos fallidos sea mayor o igual a tres.\n3. Reiniciar el contador y generar una contraseña temporal.\n4. Pedir al usuario que limpie la caché del navegador e ingrese con la contraseña temporal.",
+      "palabras_clave": "sistema academico credenciales incorrectas cuenta bloqueada intentos fallidos contrasena temporal"
+    },
+    {
+      "codigo_articulo": "KB-EVAL-002",
+      "servicio_codigo": "SRV-SIS",
+      "categoria": "Acceso y Credenciales Incorrectas",
+      "tipo_documento": "FAQ",
+      "titulo": "Contraseña temporal vencida en la intranet docente",
+      "sintomas_problema": "El docente intenta iniciar sesión en la intranet docente con una contraseña temporal y el sistema indica que el enlace o la clave expiró.",
+      "pasos_solucion": "1. Confirmar en el registro de seguridad que el token temporal tiene más de 24 horas.\n2. Generar un nuevo token de primer inicio.\n3. Indicar al docente que establezca una contraseña definitiva de al menos 12 caracteres.\n4. Validar el acceso a la intranet docente.",
+      "palabras_clave": "intranet docente contrasena temporal token expirado primer inicio sesion"
+    },
+    {
+      "codigo_articulo": "KB-EVAL-003",
+      "servicio_codigo": "SRV-SIS",
+      "categoria": "Acceso y Credenciales Incorrectas",
+      "tipo_documento": "Procedimiento",
+      "titulo": "Error de autenticación SSO por cuenta duplicada en matrícula",
+      "sintomas_problema": "El estudiante no puede ingresar por el inicio de sesión único SSO y el sistema muestra error de autenticación porque existen dos cuentas asociadas al mismo código de matrícula.",
+      "pasos_solucion": "1. Buscar al usuario por código de matrícula en el directorio institucional.\n2. Identificar la cuenta duplicada o inactiva.\n3. Fusionar los atributos en la cuenta vigente y deshabilitar la duplicada.\n4. Solicitar al estudiante reintentar el acceso SSO en una ventana privada.",
+      "palabras_clave": "SSO autenticacion cuenta duplicada matricula estudiante directorio inicio sesion"
+    },
+    {
+      "codigo_articulo": "KB-EVAL-004",
+      "servicio_codigo": "SRV-COR",
+      "categoria": "Sincronización y Bloqueo de Correo",
+      "tipo_documento": "FAQ",
+      "titulo": "Buzón de correo institucional lleno y cuota excedida",
+      "sintomas_problema": "El usuario no recibe ni envía correos y el cliente Outlook muestra un aviso de buzón lleno o cuota de almacenamiento excedida.",
+      "pasos_solucion": "1. Revisar el uso de la cuota en el panel de correo institucional.\n2. Ordenar los mensajes por tamaño y depurar adjuntos pesados.\n3. Vaciar la carpeta de elementos eliminados.\n4. Si persiste, solicitar una ampliación temporal de cuota.",
+      "palabras_clave": "correo institucional buzon lleno cuota excedida almacenamiento outlook adjuntos"
+    },
+    {
+      "codigo_articulo": "KB-EVAL-005",
+      "servicio_codigo": "SRV-COR",
+      "categoria": "Sincronización y Bloqueo de Correo",
+      "tipo_documento": "Procedimiento",
+      "titulo": "Bloqueo de correo por inicio de sesión desde ubicación inusual",
+      "sintomas_problema": "El usuario viajó y al intentar abrir su correo institucional la cuenta aparece bloqueada por un inicio de sesión desde una ubicación inusual.",
+      "pasos_solucion": "1. Confirmar con el usuario si el acceso desde otra ciudad o país fue legítimo.\n2. Si es legítimo, desbloquear la cuenta en el panel de identidades.\n3. Restablecer la contraseña y cerrar las sesiones activas.\n4. Recomendar la verificación en dos pasos.",
+      "palabras_clave": "correo bloqueo ubicacion inusual viaje desbloquear sesiones identidades"
+    },
+    {
+      "codigo_articulo": "KB-EVAL-006",
+      "servicio_codigo": "SRV-COR",
+      "categoria": "Sincronización y Bloqueo de Correo",
+      "tipo_documento": "Procedimiento",
+      "titulo": "Error de envío SMTP en Thunderbird y Outlook",
+      "sintomas_problema": "El correo institucional recibe mensajes pero no puede enviar; el cliente muestra un error de conexión SMTP con el servidor de salida.",
+      "pasos_solucion": "1. Verificar el servidor SMTP institucional y el puerto 587 con inicio TLS.\n2. Confirmar que la autenticación use la contraseña actual del correo.\n3. Eliminar y volver a crear la cuenta en Thunderbird u Outlook.\n4. Enviar un mensaje de prueba.",
+      "palabras_clave": "correo envio SMTP Thunderbird Outlook puerto 587 TLS autenticacion"
+    },
+    {
+      "codigo_articulo": "KB-EVAL-007",
+      "servicio_codigo": "SRV-RED",
+      "categoria": "Caída de Conectividad / Sin Internet",
+      "tipo_documento": "Manual",
+      "titulo": "Wi-Fi del campus no asigna dirección IP por DHCP",
+      "sintomas_problema": "El equipo se conecta a la red inalámbrica del campus pero queda sin acceso a internet y muestra dirección IP no válida o autoasignada.",
+      "pasos_solucion": "1. Olvidar la red Wi-Fi y volver a conectarse con las credenciales institucionales.\n2. Ejecutar ipconfig /release e ipconfig /renew para solicitar una IP al servidor DHCP.\n3. Verificar la dirección MAC en la lista de dispositivos permitidos.\n4. Probar la conexión en otro punto de acceso del campus.",
+      "palabras_clave": "wifi inalambrica campus dhcp direccion IP internet puntos acceso"
+    },
+    {
+      "codigo_articulo": "KB-EVAL-008",
+      "servicio_codigo": "SRV-RED",
+      "categoria": "Caída de Conectividad / Sin Internet",
+      "tipo_documento": "Procedimiento",
+      "titulo": "Puerto de red cableada sin enlace en el switch",
+      "sintomas_problema": "La computadora de la oficina no tiene conexión por cable, la roseta RJ45 no muestra luces de enlace y el puerto del switch aparece inactivo.",
+      "pasos_solucion": "1. Revisar el cable de red y las luces Link/Act de la roseta.\n2. Probar otro cable y otro puerto del switch de distribución.\n3. Verificar que el puerto esté habilitado y asignado a la VLAN correcta.\n4. Confirmar la conectividad con ping a la puerta de enlace.",
+      "palabras_clave": "red cableada roseta RJ45 switch puerto enlace VLAN cable internet"
+    },
+    {
+      "codigo_articulo": "KB-EVAL-009",
+      "servicio_codigo": "SRV-RED",
+      "categoria": "Caída de Conectividad / Sin Internet",
+      "tipo_documento": "FAQ",
+      "titulo": "VPN institucional no conecta por certificado vencido",
+      "sintomas_problema": "El usuario trabaja desde casa e intenta conectarse a la VPN institucional, pero el cliente rechaza la conexión indicando certificado vencido o error de autenticación.",
+      "pasos_solucion": "1. Verificar la fecha y hora del equipo del usuario.\n2. Renovar el certificado de acceso remoto en el portal de VPN.\n3. Reinstalar el perfil de conexión si el cliente sigue rechazando el certificado.\n4. Probar el acceso a un recurso interno.",
+      "palabras_clave": "VPN acceso remoto certificado vencido conexion casa red interna"
+    },
+    {
+      "codigo_articulo": "KB-EVAL-010",
+      "servicio_codigo": "SRV-EQU",
+      "categoria": "Falla de Hardware / No Enciende",
+      "tipo_documento": "Procedimiento",
+      "titulo": "Computadora de escritorio no enciende por falla de fuente de poder",
+      "sintomas_problema": "La computadora de escritorio no enciende, el LED de la fuente de poder no se ilumina y no hay respuesta al pulsar el botón de encendido.",
+      "pasos_solucion": "1. Verificar que el cable de alimentación y el tomacorriente funcionen.\n2. Probar el botón de encendido y revisar el LED de la fuente.\n3. Medir el voltaje de salida o sustituir la fuente de poder por una de repuesto.\n4. Si enciende, respaldar la información del disco.",
+      "palabras_clave": "computadora escritorio no enciende fuente poder LED boton encendido hardware"
+    },
+    {
+      "codigo_articulo": "KB-EVAL-011",
+      "servicio_codigo": "SRV-EQU",
+      "categoria": "Falla de Hardware / No Enciende",
+      "tipo_documento": "FAQ",
+      "titulo": "Laptop se apaga sola por sobrecalentamiento del ventilador",
+      "sintomas_problema": "La laptop se apaga repentinamente después de unos minutos de uso, el ventilador suena fuerte y la base está muy caliente.",
+      "pasos_solucion": "1. Revisar las rejillas de ventilación y retirar el polvo con aire comprimido.\n2. Verificar que el ventilador gire y que la pasta térmica esté en buen estado.\n3. Monitorear la temperatura del procesador.\n4. Si persiste, reemplazar el ventilador o el disipador.",
+      "palabras_clave": "laptop se apaga sobrecalentamiento ventilador temperatura pasta termica hardware"
+    },
+    {
+      "codigo_articulo": "KB-EVAL-012",
+      "servicio_codigo": "SRV-EQU",
+      "categoria": "Falla de Hardware / No Enciende",
+      "tipo_documento": "FAQ",
+      "titulo": "Monitor sin señal por cable de video flojo o dañado",
+      "sintomas_problema": "El monitor muestra el mensaje sin señal aunque la computadora está encendida; el cable HDMI o VGA puede estar flojo o dañado.",
+      "pasos_solucion": "1. Revisar que el cable HDMI, DisplayPort o VGA esté firmemente conectado en ambos extremos.\n2. Probar otro cable de video y otra entrada del monitor.\n3. Verificar la fuente de entrada seleccionada en el menú del monitor.\n4. Si el monitor sigue sin señal, probar con otro equipo.",
+      "palabras_clave": "monitor sin senal HDMI VGA DisplayPort cable video pantalla hardware"
+    },
+    {
+      "codigo_articulo": "KB-EVAL-013",
+      "servicio_codigo": "SRV-SW",
+      "categoria": "Instalación o Error de Software",
+      "tipo_documento": "Procedimiento",
+      "titulo": "Licencia de antivirus vencida y sin actualizaciones",
+      "sintomas_problema": "El antivirus corporativo muestra una alerta de licencia vencida, no permite actualizar las definiciones y el equipo queda desprotegido.",
+      "pasos_solucion": "1. Renovar la licencia desde el panel de administración del antivirus.\n2. Asignar la nueva clave de activación al equipo afectado.\n3. Ejecutar la actualización de definiciones y un análisis completo.\n4. Verificar que el servicio del antivirus quede activo.",
+      "palabras_clave": "antivirus licencia vencida actualizacion definiciones software"
+    },
+    {
+      "codigo_articulo": "KB-EVAL-014",
+      "servicio_codigo": "SRV-SW",
+      "categoria": "Instalación o Error de Software",
+      "tipo_documento": "FAQ",
+      "titulo": "Microsoft Office se cierra inesperadamente al abrir documentos",
+      "sintomas_problema": "Word y Excel se cierran de forma inesperada al abrir archivos; el programa muestra un error y se reinicia sin guardar los cambios.",
+      "pasos_solucion": "1. Abrir Office en modo seguro y deshabilitar los complementos recientes.\n2. Reparar la instalación de Microsoft Office desde Configuración.\n3. Restablecer la plantilla Normal.dotm y limpiar la caché de documentos recientes.\n4. Actualizar Office a la última versión.",
+      "palabras_clave": "office word excel se cierra cierre inesperado complementos software"
+    },
+    {
+      "codigo_articulo": "KB-EVAL-015",
+      "servicio_codigo": "SRV-SW",
+      "categoria": "Instalación o Error de Software",
+      "tipo_documento": "Procedimiento",
+      "titulo": "Error al instalar software de ingeniería por permisos de administrador",
+      "sintomas_problema": "El usuario intenta instalar un software de ingeniería como AutoCAD o MATLAB y la instalación falla con un mensaje de permisos insuficientes.",
+      "pasos_solucion": "1. Confirmar que el usuario tenga rol de administrador local o use una cuenta de instalación.\n2. Ejecutar el instalador con la opción de privilegios elevados.\n3. Verificar los requisitos de disco y la versión compatible del sistema operativo.\n4. Instalar las licencias del software y probar el inicio.",
+      "palabras_clave": "instalacion software ingenieria AutoCAD MATLAB permisos administrador licencia"
+    },
+    {
+      "codigo_articulo": "KB-EVAL-016",
+      "servicio_codigo": "SRV-IMP",
+      "categoria": "Atasco o Desconfiguración de Impresora",
+      "tipo_documento": "FAQ",
+      "titulo": "Cola de impresión atascada y servicio Spooler detenido",
+      "sintomas_problema": "Los documentos enviados a la impresora multifuncional se quedan en estado imprimiendo y no salen; la cola de impresión aparece bloqueada.",
+      "pasos_solucion": "1. Abrir services.msc y detener el servicio Spooler.\n2. Eliminar los archivos temporales de la carpeta C:\\Windows\\System32\\spool\\PRINTERS.\n3. Iniciar nuevamente el Spooler y reenviar la cola.\n4. Verificar la conexión con la impresora.",
+      "palabras_clave": "impresora cola impresion atascada spooler multifuncional driver"
+    },
+    {
+      "codigo_articulo": "KB-EVAL-017",
+      "servicio_codigo": "SRV-IMP",
+      "categoria": "Atasco o Desconfiguración de Impresora",
+      "tipo_documento": "Procedimiento",
+      "titulo": "Impresora de red sin conexión por dirección IP fija",
+      "sintomas_problema": "La impresora multifuncional de red aparece sin conexión en las computadoras del área y no responde; el equipo tiene asignada una dirección IP fija.",
+      "pasos_solucion": "1. Verificar que la impresora esté encendida y conectada al cable de red.\n2. Hacer ping a la dirección IP fija de la impresora.\n3. Revisar la configuración de red de la impresora y reinstalar el puerto TCP/IP en los equipos.\n4. Reenviar un trabajo de prueba.",
+      "palabras_clave": "impresora red sin conexion direccion IP ping puerto TCP multifuncional"
+    },
+    {
+      "codigo_articulo": "KB-EVAL-018",
+      "servicio_codigo": "SRV-IMP",
+      "categoria": "Atasco o Desconfiguración de Impresora",
+      "tipo_documento": "FAQ",
+      "titulo": "Error de tóner o unidad de imagen en impresora multifuncional",
+      "sintomas_problema": "La impresora multifuncional muestra en pantalla un error de tóner o de unidad de imagen y detiene la impresión aunque haya papel.",
+      "pasos_solucion": "1. Abrir la tapa y retirar el cartucho de tóner o la unidad de imagen.\n2. Verificar que el tóner tenga polvo y que los contactos estén limpios.\n3. Reinstalar o reemplazar el tóner o la unidad de imagen por un repuesto compatible.\n4. Reiniciar la impresora y completar el ciclo de calibración.",
+      "palabras_clave": "impresora toner unidad imagen multifuncional error repuesto calibracion"
+    }
+  ]
+}

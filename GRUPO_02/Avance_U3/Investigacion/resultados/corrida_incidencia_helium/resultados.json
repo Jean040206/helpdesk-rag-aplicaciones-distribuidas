@@ -1,0 +1,2323 @@
+{
+    "run_id": "u3-formal-reducido-2026-12-21",
+    "generado_en": "2026-12-21T21:15:05-05:00",
+    "inicio": "2026-12-21T21:05:50-05:00",
+    "fin": "2026-12-21T21:15:05-05:00",
+    "dataset": {
+        "version": "1.0.0",
+        "corpus_version": "1.0.0",
+        "corpus_sha256": "c6ad7e514d045540c558482afb8355736f6969ba361f43f25ee8ecec355d4586",
+        "articulos_corpus": 18,
+        "casos_ejecutados": 10,
+        "casos_ids": [
+            "EVAL-001",
+            "EVAL-003",
+            "EVAL-007",
+            "EVAL-009",
+            "EVAL-012",
+            "EVAL-015",
+            "EVAL-017",
+            "EVAL-025",
+            "EVAL-028",
+            "EVAL-030"
+        ]
+    },
+    "configuracion": {
+        "metodos": [
+            "Asistente_RAG",
+            "LLM_Sin_Contexto",
+            "Recuperacion_KB"
+        ],
+        "intentos_maximos": 1,
+        "espera_reintento_ms": 0,
+        "pausa_entre_llamadas_ms": 3000,
+        "repeticiones": 1,
+        "prompt_ciego": true,
+        "modelo_configurado": "gemini-helium",
+        "modelo_respaldo": "gemini-helium",
+        "temperatura": 0.2,
+        "max_output_tokens": 2048,
+        "max_fuentes": 5,
+        "base_datos": "helpdesk_rag_eval_db",
+        "php_version": "8.5.12",
+        "laravel_version": "13.40.0"
+    },
+    "resumen": {
+        "total_ejecuciones": 30,
+        "por_metodo": [
+            {
+                "metodo": "Asistente_RAG",
+                "total": 10,
+                "exitosas": 1,
+                "errores": 9,
+                "con_fuentes": 10,
+                "tiempo_total_ms": 227979,
+                "tokens_entrada_total": 1564,
+                "tokens_salida_total": 284,
+                "modelos": [
+                    "gemini-helium"
+                ],
+                "tiempo_promedio_ms": 22798
+            },
+            {
+                "metodo": "LLM_Sin_Contexto",
+                "total": 10,
+                "exitosas": 5,
+                "errores": 5,
+                "con_fuentes": 0,
+                "tiempo_total_ms": 238041,
+                "tokens_entrada_total": 3163,
+                "tokens_salida_total": 1800,
+                "modelos": [
+                    "gemini-helium"
+                ],
+                "tiempo_promedio_ms": 23804
+            },
+            {
+                "metodo": "Recuperacion_KB",
+                "total": 10,
+                "exitosas": 10,
+                "errores": 0,
+                "con_fuentes": 10,
+                "tiempo_total_ms": 694,
+                "tokens_entrada_total": 0,
+                "tokens_salida_total": 0,
+                "modelos": [],
+                "tiempo_promedio_ms": 69
+            }
+        ]
+    },
+    "resultados": [
+        {
+            "run_id": "u3-formal-reducido-2026-12-21",
+            "caso_id": "EVAL-001",
+            "metodo": "Asistente_RAG",
+            "repeticion": 1,
+            "intento": 1,
+            "intentos_realizados": 1,
+            "intentos_historial": [
+                {
+                    "intento": 1,
+                    "id_evaluacion_rag": 1,
+                    "estado": "error",
+                    "error_mensaje": "Gemini respondió HTTP 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
+                }
+            ],
+            "id_evaluacion_rag": 1,
+            "estado": "error",
+            "error_mensaje": "Gemini respondió HTTP 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+            "servicio_esperado": "SRV-SIS",
+            "categoria_esperada": "Acceso y Credenciales Incorrectas",
+            "prioridad_esperada": "Alta",
+            "dificultad": "facil",
+            "servicio_sugerido": null,
+            "categoria_sugerida": null,
+            "prioridad_sugerida": null,
+            "confianza": null,
+            "tiempo_procesamiento_ms": 1867,
+            "tokens_entrada": null,
+            "tokens_salida": null,
+            "proveedor": "Google",
+            "modelo_utilizado": "gemini-helium",
+            "fuentes": [
+                "KB-EVAL-001",
+                "KB-EVAL-003",
+                "KB-EVAL-002",
+                "KB-EVAL-005",
+                "KB-EVAL-011"
+            ],
+            "fuentes_detalle": [
+                {
+                    "codigo_articulo": "KB-EVAL-001",
+                    "posicion": 1,
+                    "score": 15.6924
+                },
+                {
+                    "codigo_articulo": "KB-EVAL-003",
+                    "posicion": 2,
+                    "score": 1.9496
+                },
+                {
+                    "codigo_articulo": "KB-EVAL-002",
+                    "posicion": 3,
+                    "score": 1.2201
+                },
+                {
+                    "codigo_articulo": "KB-EVAL-005",
+                    "posicion": 4,
+                    "score": 1.846
+                },
+                {
+                    "codigo_articulo": "KB-EVAL-011",
+                    "posicion": 5,
+                    "score": 1.5757
+                }
+            ],
+            "articulos_relevantes": [
+                "KB-EVAL-001"
+            ],
+            "puntos_clave": [
+                "reiniciar el contador de intentos fallidos",
+                "generar contraseña temporal",
+                "limpiar la caché del navegador"
+            ],
+            "posible_causa": null,
+            "solucion_recomendada": null,
+            "articulos_relevantes_corpus": [
+                "KB-EVAL-001"
+            ],
+            "articulos_fuera_corpus": [],
+            "ultimo_intento": {
+                "intento": 1,
+                "id_evaluacion_rag": 1,
+                "estado": "error",
+                "error_mensaje": "Gemini respondió HTTP 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
+            }
+        },
+        {
+            "run_id": "u3-formal-reducido-2026-12-21",
+            "caso_id": "EVAL-001",
+            "metodo": "LLM_Sin_Contexto",
+            "repeticion": 1,
+            "intento": 1,
+            "intentos_realizados": 1,
+            "intentos_historial": [
+                {
+                    "intento": 1,
+                    "id_evaluacion_rag": 2,
+                    "estado": "error",
+                    "error_mensaje": "No se pudo conectar con Gemini: cURL error 28: Operation timed out after 45014 milliseconds with 0 bytes received (see https://curl.se/libcurl/c/libcurl-errors.html) for https://generativelanguage.googleapis.com/v1beta/models/gemini-helium:generateContent"
+                }
+            ],
+            "id_evaluacion_rag": 2,
+            "estado": "error",
+            "error_mensaje": "No se pudo conectar con Gemini: cURL error 28: Operation timed out after 45014 milliseconds with 0 bytes received (see https://curl.se/libcurl/c/libcurl-errors.html) for https://generativelanguage.googleapis.com/v1beta/models/gemini-helium:generateContent",
+            "servicio_esperado": "SRV-SIS",
+            "categoria_esperada": "Acceso y Credenciales Incorrectas",
+            "prioridad_esperada": "Alta",
+            "dificultad": "facil",
+            "servicio_sugerido": null,
+            "categoria_sugerida": null,
+            "prioridad_sugerida": null,
+            "confianza": null,
+            "tiempo_procesamiento_ms": 45360,
+            "tokens_entrada": null,
+            "tokens_salida": null,
+            "proveedor": "Google",
+            "modelo_utilizado": "gemini-helium",
+            "fuentes": [],
+            "fuentes_detalle": [],
+            "articulos_relevantes": [
+                "KB-EVAL-001"
+            ],
+            "puntos_clave": [
+                "reiniciar el contador de intentos fallidos",
+                "generar contraseña temporal",
+                "limpiar la caché del navegador"
+            ],
+            "posible_causa": null,
+            "solucion_recomendada": null,
+            "articulos_relevantes_corpus": [],
+            "articulos_fuera_corpus": [],
+            "ultimo_intento": {
+                "intento": 1,
+                "id_evaluacion_rag": 2,
+                "estado": "error",
+                "error_mensaje": "No se pudo conectar con Gemini: cURL error 28: Operation timed out after 45014 milliseconds with 0 bytes received (see https://curl.se/libcurl/c/libcurl-errors.html) for https://generativelanguage.googleapis.com/v1beta/models/gemini-helium:generateContent"
+            }
+        },
+        {
+            "run_id": "u3-formal-reducido-2026-12-21",
+            "caso_id": "EVAL-001",
+            "metodo": "Recuperacion_KB",
+            "repeticion": 1,
+            "intento": 1,
+            "intentos_realizados": 1,
+            "intentos_historial": [
+                {
+                    "intento": 1,
+                    "id_evaluacion_rag": 3,
+                    "estado": "exitosa",
+                    "error_mensaje": null
+                }
+            ],
+            "id_evaluacion_rag": 3,
+            "estado": "exitosa",
+            "error_mensaje": null,
+            "servicio_esperado": "SRV-SIS",
+            "categoria_esperada": "Acceso y Credenciales Incorrectas",
+            "prioridad_esperada": "Alta",
+            "dificultad": "facil",
+            "servicio_sugerido": "Sistemas Institucionales",
+            "categoria_sugerida": "Acceso y Credenciales Incorrectas",
+            "prioridad_sugerida": null,
+            "confianza": null,
+            "tiempo_procesamiento_ms": 49,
+            "tokens_entrada": null,
+            "tokens_salida": null,
+            "proveedor": null,
+            "modelo_utilizado": null,
+            "fuentes": [
+                "KB-EVAL-001",
+                "KB-EVAL-003",
+                "KB-EVAL-002",
+                "KB-EVAL-005",
+                "KB-EVAL-011"
+            ],
+            "fuentes_detalle": [
+                {
+                    "codigo_articulo": "KB-EVAL-001",
+                    "posicion": 1,
+                    "score": 15.6924
+                },
+                {
+                    "codigo_articulo": "KB-EVAL-003",
+                    "posicion": 2,
+                    "score": 1.9496
+                },
+                {
+                    "codigo_articulo": "KB-EVAL-002",
+                    "posicion": 3,
+                    "score": 1.2201
+                },
+                {
+                    "codigo_articulo": "KB-EVAL-005",
+                    "posicion": 4,
+                    "score": 1.846
+                },
+                {
+                    "codigo_articulo": "KB-EVAL-011",
+                    "posicion": 5,
+                    "score": 1.5757
+                }
+            ],
+            "articulos_relevantes": [
+                "KB-EVAL-001"
+            ],
+            "puntos_clave": [
+                "reiniciar el contador de intentos fallidos",
+                "generar contraseña temporal",
+                "limpiar la caché del navegador"
+            ],
+            "posible_causa": "El usuario ingresa su usuario y contraseña en el Sistema Académico y recibe el mensaje de credenciales incorrectas o cuenta bloqueada tras varios intentos fallidos.",
+            "solucion_recomendada": "1. Ingresar al módulo de Seguridad del Sistema Académico.\n2. Verificar que el contador de intentos fallidos sea mayor o igual a tres.\n3. Reiniciar el contador y generar una contraseña temporal.\n4. Pedir al usuario que limpie la caché del navegador e ingrese con la contraseña temporal.",
+            "articulos_relevantes_corpus": [
+                "KB-EVAL-001"
+            ],
+            "articulos_fuera_corpus": [],
+            "ultimo_intento": {
+                "intento": 1,
+                "id_evaluacion_rag": 3,
+                "estado": "exitosa",
+                "error_mensaje": null
+            }
+        },
+        {
+            "run_id": "u3-formal-reducido-2026-12-21",
+            "caso_id": "EVAL-003",
+            "metodo": "Asistente_RAG",
+            "repeticion": 1,
+            "intento": 1,
+            "intentos_realizados": 1,
+            "intentos_historial": [
+                {
+                    "intento": 1,
+                    "id_evaluacion_rag": 4,
+                    "estado": "error",
+                    "error_mensaje": "No se pudo conectar con Gemini: cURL error 28: Operation timed out after 45001 milliseconds with 0 bytes received (see https://curl.se/libcurl/c/libcurl-errors.html) for https://generativelanguage.googleapis.com/v1beta/models/gemini-helium:generateContent"
+                }
+            ],
+            "id_evaluacion_rag": 4,
+            "estado": "error",
+            "error_mensaje": "No se pudo conectar con Gemini: cURL error 28: Operation timed out after 45001 milliseconds with 0 bytes received (see https://curl.se/libcurl/c/libcurl-errors.html) for https://generativelanguage.googleapis.com/v1beta/models/gemini-helium:generateContent",
+            "servicio_esperado": "SRV-SIS",
+            "categoria_esperada": "Acceso y Credenciales Incorrectas",
+            "prioridad_esperada": "Alta",
+            "dificultad": "dificil",
+            "servicio_sugerido": null,
+            "categoria_sugerida": null,
+            "prioridad_sugerida": null,
+            "confianza": null,
+            "tiempo_procesamiento_ms": 45090,
+            "tokens_entrada": null,
+            "tokens_salida": null,
+            "proveedor": "Google",
+            "modelo_utilizado": "gemini-helium",
+            "fuentes": [
+                "KB-EVAL-003",
+                "KB-EVAL-001",
+                "KB-EVAL-002",
+                "KB-EVAL-015",
+                "KB-EVAL-006"
+            ],
+            "fuentes_detalle": [
+                {
+                    "codigo_articulo": "KB-EVAL-003",
+                    "posicion": 1,
+                    "score": 26.4724
+                },
+                {
+                    "codigo_articulo": "KB-EVAL-001",
+                    "posicion": 2,
+                    "score": 1.9205
+                },
+                {
+                    "codigo_articulo": "KB-EVAL-002",
+                    "posicion": 3,
+                    "score": 1.5645
+                },
+                {
+                    "codigo_articulo": "KB-EVAL-015",
+                    "posicion": 4,
+                    "score": 2.4233
+                },
+                {
+                    "codigo_articulo": "KB-EVAL-006",
+                    "posicion": 5,
+                    "score": 1.9649
+                }
+            ],
+            "articulos_relevantes": [
+                "KB-EVAL-003"
+            ],
+            "puntos_clave": [
+                "buscar por código de matrícula",
+                "identificar y deshabilitar la cuenta duplicada",
+                "reintentar el acceso SSO"
+            ],
+            "posible_causa": null,
+            "solucion_recomendada": null,
+            "articulos_relevantes_corpus": [
+                "KB-EVAL-003"
+            ],
+            "articulos_fuera_corpus": [],
+            "ultimo_intento": {
+                "intento": 1,
+                "id_evaluacion_rag": 4,
+                "estado": "error",
+                "error_mensaje": "No se pudo conectar con Gemini: cURL error 28: Operation timed out after 45001 milliseconds with 0 bytes received (see https://curl.se/libcurl/c/libcurl-errors.html) for https://generativelanguage.googleapis.com/v1beta/models/gemini-helium:generateContent"
+            }
+        },
+        {
+            "run_id": "u3-formal-reducido-2026-12-21",
+            "caso_id": "EVAL-003",
+            "metodo": "LLM_Sin_Contexto",
+            "repeticion": 1,
+            "intento": 1,
+            "intentos_realizados": 1,
+            "intentos_historial": [
+                {
+                    "intento": 1,
+                    "id_evaluacion_rag": 5,
+                    "estado": "exitosa",
+                    "error_mensaje": null
+                }
+            ],
+            "id_evaluacion_rag": 5,
+            "estado": "exitosa",
+            "error_mensaje": null,
+            "servicio_esperado": "SRV-SIS",
+            "categoria_esperada": "Acceso y Credenciales Incorrectas",
+            "prioridad_esperada": "Alta",
+            "dificultad": "dificil",
+            "servicio_sugerido": "Sistemas Institucionales",
+            "categoria_sugerida": "Acceso y Credenciales Incorrectas",
+            "prioridad_sugerida": "Media",
+            "confianza": 75,
+            "tiempo_procesamiento_ms": 31160,
+            "tokens_entrada": 632,
+            "tokens_salida": 321,
+            "proveedor": "Google",
+            "modelo_utilizado": "gemini-helium",
+            "fuentes": [],
+            "fuentes_detalle": [],
+            "articulos_relevantes": [
+                "KB-EVAL-003"
+            ],
+            "puntos_clave": [
+                "buscar por código de matrícula",
+                "identificar y deshabilitar la cuenta duplicada",
+                "reintentar el acceso SSO"
+            ],
+            "posible_causa": "Es posible que exista un conflicto de identidad por cuentas duplicadas asociadas al mismo estudiante o código de matrícula en el sistema de inicio de sesión único (SSO), una desincronización de atributos de la cuenta, credenciales incorrectas o una sesión anterior almacenada en la caché del navegador.",
+            "solucion_recomendada": "1. Solicitar al estudiante que intente iniciar sesión desde una ventana de incógnito o tras limpiar la caché y las cookies del navegador para descartar conflictos con sesiones previas. 2. Verificar que esté utilizando el formato de usuario correcto y una contraseña vigente. 3. Consultar en el sistema de gestión de identidades o directorio institucional si existen dos cuentas vinculadas al mismo estudiante o código de matrícula. 4. Si se confirma la duplicidad, aplicar el procedimiento autorizado o escalar al área correspondiente para deshabilitar o unificar la cuenta en conflicto y asegurar la correcta sincronización de la cuenta principal. 5. Revisar los registros de autenticación del SSO para identificar el motivo exacto del rechazo en caso de que el error persista. 6. Pedir al estudiante que pruebe nuevamente el ingreso y confirme la resolución del problema.",
+            "articulos_relevantes_corpus": [],
+            "articulos_fuera_corpus": [],
+            "ultimo_intento": {
+                "intento": 1,
+                "id_evaluacion_rag": 5,
+                "estado": "exitosa",
+                "error_mensaje": null
+            }
+        },
+        {
+            "run_id": "u3-formal-reducido-2026-12-21",
+            "caso_id": "EVAL-003",
+            "metodo": "Recuperacion_KB",
+            "repeticion": 1,
+            "intento": 1,
+            "intentos_realizados": 1,
+            "intentos_historial": [
+                {
+                    "intento": 1,
+                    "id_evaluacion_rag": 6,
+                    "estado": "exitosa",
+                    "error_mensaje": null
+                }
+            ],
+            "id_evaluacion_rag": 6,
+            "estado": "exitosa",
+            "error_mensaje": null,
+            "servicio_esperado": "SRV-SIS",
+            "categoria_esperada": "Acceso y Credenciales Incorrectas",
+            "prioridad_esperada": "Alta",
+            "dificultad": "dificil",
+            "servicio_sugerido": "Sistemas Institucionales",
+            "categoria_sugerida": "Acceso y Credenciales Incorrectas",
+            "prioridad_sugerida": null,
+            "confianza": null,
+            "tiempo_procesamiento_ms": 71,
+            "tokens_entrada": null,
+            "tokens_salida": null,
+            "proveedor": null,
+            "modelo_utilizado": null,
+            "fuentes": [
+                "KB-EVAL-003",
+                "KB-EVAL-001",
+                "KB-EVAL-002",
+                "KB-EVAL-015",
+                "KB-EVAL-006"
+            ],
+            "fuentes_detalle": [
+                {
+                    "codigo_articulo": "KB-EVAL-003",
+                    "posicion": 1,
+                    "score": 26.4724
+                },
+                {
+                    "codigo_articulo": "KB-EVAL-001",
+                    "posicion": 2,
+                    "score": 1.9205
+                },
+                {
+                    "codigo_articulo": "KB-EVAL-002",
+                    "posicion": 3,
+                    "score": 1.5645
+                },
+                {
+                    "codigo_articulo": "KB-EVAL-015",
+                    "posicion": 4,
+                    "score": 2.4233
+                },
+                {
+                    "codigo_articulo": "KB-EVAL-006",
+                    "posicion": 5,
+                    "score": 1.9649
+                }
+            ],
+            "articulos_relevantes": [
+                "KB-EVAL-003"
+            ],
+            "puntos_clave": [
+                "buscar por código de matrícula",
+                "identificar y deshabilitar la cuenta duplicada",
+                "reintentar el acceso SSO"
+            ],
+            "posible_causa": "El estudiante no puede ingresar por el inicio de sesión único SSO y el sistema muestra error de autenticación porque existen dos cuentas asociadas al mismo código de matrícula.",
+            "solucion_recomendada": "1. Buscar al usuario por código de matrícula en el directorio institucional.\n2. Identificar la cuenta duplicada o inactiva.\n3. Fusionar los atributos en la cuenta vigente y deshabilitar la duplicada.\n4. Solicitar al estudiante reintentar el acceso SSO en una ventana privada.",
+            "articulos_relevantes_corpus": [
+                "KB-EVAL-003"
+            ],
+            "articulos_fuera_corpus": [],
+            "ultimo_intento": {
+                "intento": 1,
+                "id_evaluacion_rag": 6,
+                "estado": "exitosa",
+                "error_mensaje": null
+            }
+        },
+        {
+            "run_id": "u3-formal-reducido-2026-12-21",
+            "caso_id": "EVAL-007",
+            "metodo": "Asistente_RAG",
+            "repeticion": 1,
+            "intento": 1,
+            "intentos_realizados": 1,
+            "intentos_historial": [
+                {
+                    "intento": 1,
+                    "id_evaluacion_rag": 7,
+                    "estado": "error",
+                    "error_mensaje": "Gemini respondió HTTP 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
+                }
+            ],
+            "id_evaluacion_rag": 7,
+            "estado": "error",
+            "error_mensaje": "Gemini respondió HTTP 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+            "servicio_esperado": "SRV-COR",
+            "categoria_esperada": "Sincronización y Bloqueo de Correo",
+            "prioridad_esperada": "Alta",
+            "dificultad": "facil",
+            "servicio_sugerido": null,
+            "categoria_sugerida": null,
+            "prioridad_sugerida": null,
+            "confianza": null,
+            "tiempo_procesamiento_ms": 5388,
+            "tokens_entrada": null,
+            "tokens_salida": null,
+            "proveedor": "Google",
+            "modelo_utilizado": "gemini-helium",
+            "fuentes": [
+                "KB-EVAL-005",
+                "KB-EVAL-004",
+                "KB-EVAL-006",
+                "KB-EVAL-017",
+                "KB-EVAL-003"
+            ],
+            "fuentes_detalle": [
+                {
+                    "codigo_articulo": "KB-EVAL-005",
+                    "posicion": 1,
+                    "score": 11.3731
+                },
+                {
+                    "codigo_articulo": "KB-EVAL-004",
+                    "posicion": 2,
+                    "score": 2.0401
+                },
+                {
+                    "codigo_articulo": "KB-EVAL-006",
+                    "posicion": 3,
+                    "score": 1.9036
+                },
+                {
+                    "codigo_articulo": "KB-EVAL-017",
+                    "posicion": 4,
+                    "score": 1.9623
+                },
+                {
+                    "codigo_articulo": "KB-EVAL-003",
+                    "posicion": 5,
+                    "score": 1.5184
+                }
+            ],
+            "articulos_relevantes": [
+                "KB-EVAL-005"
+            ],
+            "puntos_clave": [
+                "confirmar si el acceso fue legítimo",
+                "desbloquear la cuenta",
+                "restablecer contraseña y cerrar sesiones activas"
+            ],
+            "posible_causa": null,
+            "solucion_recomendada": null,
+            "articulos_relevantes_corpus": [
+                "KB-EVAL-005"
+            ],
+            "articulos_fuera_corpus": [],
+            "ultimo_intento": {
+                "intento": 1,
+                "id_evaluacion_rag": 7,
+                "estado": "error",
+                "error_mensaje": "Gemini respondió HTTP 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
+            }
+        },
+        {
+            "run_id": "u3-formal-reducido-2026-12-21",
+            "caso_id": "EVAL-007",
+            "metodo": "LLM_Sin_Contexto",
+            "repeticion": 1,
+            "intento": 1,
+            "intentos_realizados": 1,
+            "intentos_historial": [
+                {
+                    "intento": 1,
+                    "id_evaluacion_rag": 8,
+                    "estado": "exitosa",
+                    "error_mensaje": null
+                }
+            ],
+            "id_evaluacion_rag": 8,
+            "estado": "exitosa",
+            "error_mensaje": null,
+            "servicio_esperado": "SRV-COR",
+            "categoria_esperada": "Sincronización y Bloqueo de Correo",
+            "prioridad_esperada": "Alta",
+            "dificultad": "facil",
+            "servicio_sugerido": "Cuentas de Usuario y Correo",
+            "categoria_sugerida": "Sincronización y Bloqueo de Correo",
+            "prioridad_sugerida": "Media",
+            "confianza": 80,
+            "tiempo_procesamiento_ms": 31813,
+            "tokens_entrada": 631,
+            "tokens_salida": 305,
+            "proveedor": "Google",
+            "modelo_utilizado": "gemini-helium",
+            "fuentes": [],
+            "fuentes_detalle": [],
+            "articulos_relevantes": [
+                "KB-EVAL-005"
+            ],
+            "puntos_clave": [
+                "confirmar si el acceso fue legítimo",
+                "desbloquear la cuenta",
+                "restablecer contraseña y cerrar sesiones activas"
+            ],
+            "posible_causa": "El mecanismo de seguridad del proveedor de correo detectó un intento de inicio de sesión desde una ubicación geográfica o dirección IP inusual debido al viaje de trabajo, por lo que bloqueó el acceso de forma preventiva para proteger la cuenta ante un posible acceso no autorizado.",
+            "solucion_recomendada": "1. Verificar la identidad del usuario mediante un canal seguro antes de realizar cambios en la cuenta. 2. Confirmar con el usuario la fecha, ubicación aproximada y dispositivo desde el que intentó acceder para validar que la actividad sea legítima. 3. Revisar los registros de inicio de sesión y alertas de seguridad en la consola de administración de correo para descartar accesos no autorizados. 4. Si no se detecta actividad sospechosa, desbloquear la cuenta o aprobar el inicio de sesión legítimo; en caso de duda, forzar un restablecimiento de contraseña y cerrar sesiones activas. 5. Comprobar que los métodos de autenticación multifactor (MFA) y recuperación estén actualizados y pedir al usuario que confirme el acceso correcto a su correo.",
+            "articulos_relevantes_corpus": [],
+            "articulos_fuera_corpus": [],
+            "ultimo_intento": {
+                "intento": 1,
+                "id_evaluacion_rag": 8,
+                "estado": "exitosa",
+                "error_mensaje": null
+            }
+        },
+        {
+            "run_id": "u3-formal-reducido-2026-12-21",
+            "caso_id": "EVAL-007",
+            "metodo": "Recuperacion_KB",
+            "repeticion": 1,
+            "intento": 1,
+            "intentos_realizados": 1,
+            "intentos_historial": [
+                {
+                    "intento": 1,
+                    "id_evaluacion_rag": 9,
+                    "estado": "exitosa",
+                    "error_mensaje": null
+                }
+            ],
+            "id_evaluacion_rag": 9,
+            "estado": "exitosa",
+            "error_mensaje": null,
+            "servicio_esperado": "SRV-COR",
+            "categoria_esperada": "Sincronización y Bloqueo de Correo",
+            "prioridad_esperada": "Alta",
+            "dificultad": "facil",
+            "servicio_sugerido": "Cuentas de Usuario y Correo",
+            "categoria_sugerida": "Sincronización y Bloqueo de Correo",
+            "prioridad_sugerida": null,
+            "confianza": null,
+            "tiempo_procesamiento_ms": 81,
+            "tokens_entrada": null,
+            "tokens_salida": null,
+            "proveedor": null,
+            "modelo_utilizado": null,
+            "fuentes": [
+                "KB-EVAL-005",
+                "KB-EVAL-004",
+                "KB-EVAL-006",
+                "KB-EVAL-017",
+                "KB-EVAL-003"
+            ],
+            "fuentes_detalle": [
+                {
+                    "codigo_articulo": "KB-EVAL-005",
+                    "posicion": 1,
+                    "score": 11.3731
+                },
+                {
+                    "codigo_articulo": "KB-EVAL-004",
+                    "posicion": 2,
+                    "score": 2.0401
+                },
+                {
+                    "codigo_articulo": "KB-EVAL-006",
+                    "posicion": 3,
+                    "score": 1.9036
+                },
+                {
+                    "codigo_articulo": "KB-EVAL-017",
+                    "posicion": 4,
+                    "score": 1.9623
+                },
+                {
+                    "codigo_articulo": "KB-EVAL-003",
+                    "posicion": 5,
+                    "score": 1.5184
+                }
+            ],
+            "articulos_relevantes": [
+                "KB-EVAL-005"
+            ],
+            "puntos_clave": [
+                "confirmar si el acceso fue legítimo",
+                "desbloquear la cuenta",
+                "restablecer contraseña y cerrar sesiones activas"
+            ],
+            "posible_causa": "El usuario viajó y al intentar abrir su correo institucional la cuenta aparece bloqueada por un inicio de sesión desde una ubicación inusual.",
+            "solucion_recomendada": "1. Confirmar con el usuario si el acceso desde otra ciudad o país fue legítimo.\n2. Si es legítimo, desbloquear la cuenta en el panel de identidades.\n3. Restablecer la contraseña y cerrar las sesiones activas.\n4. Recomendar la verificación en dos pasos.",
+            "articulos_relevantes_corpus": [
+                "KB-EVAL-005"
+            ],
+            "articulos_fuera_corpus": [],
+            "ultimo_intento": {
+                "intento": 1,
+                "id_evaluacion_rag": 9,
+                "estado": "exitosa",
+                "error_mensaje": null
+            }
+        },
+        {
+            "run_id": "u3-formal-reducido-2026-12-21",
+            "caso_id": "EVAL-009",
+            "metodo": "Asistente_RAG",
+            "repeticion": 1,
+            "intento": 1,
+            "intentos_realizados": 1,
+            "intentos_historial": [
+                {
+                    "intento": 1,
+                    "id_evaluacion_rag": 10,
+                    "estado": "error",
+                    "error_mensaje": "Gemini respondió HTTP 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
+                }
+            ],
+            "id_evaluacion_rag": 10,
+            "estado": "error",
+            "error_mensaje": "Gemini respondió HTTP 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+            "servicio_esperado": "SRV-COR",
+            "categoria_esperada": "Sincronización y Bloqueo de Correo",
+            "prioridad_esperada": "Baja",
+            "dificultad": "media",
+            "servicio_sugerido": null,
+            "categoria_sugerida": null,
+            "prioridad_sugerida": null,
+            "confianza": null,
+            "tiempo_procesamiento_ms": 4938,
+            "tokens_entrada": null,
+            "tokens_salida": null,
+            "proveedor": "Google",
+            "modelo_utilizado": "gemini-helium",
+            "fuentes": [
+                "KB-EVAL-004",
+                "KB-EVAL-006",
+                "KB-EVAL-005",
+                "KB-EVAL-003",
+                "KB-EVAL-012"
+            ],
+            "fuentes_detalle": [
+                {
+                    "codigo_articulo": "KB-EVAL-004",
+                    "posicion": 1,
+                    "score": 22.4472
+                },
+                {
+                    "codigo_articulo": "KB-EVAL-006",
+                    "posicion": 2,
+                    "score": 4.8868
+                },
+                {
+                    "codigo_articulo": "KB-EVAL-005",
+                    "posicion": 3,
+                    "score": 2.7187
+                },
+                {
+                    "codigo_articulo": "KB-EVAL-003",
+                    "posicion": 4,
+                    "score": 3.3791
+                },
+                {
+                    "codigo_articulo": "KB-EVAL-012",
+                    "posicion": 5,
+                    "score": 0.9106
+                }
+            ],
+            "articulos_relevantes": [
+                "KB-EVAL-004"
+            ],
+            "puntos_clave": [
+                "depurar adjuntos pesados",
+                "vaciar carpeta de eliminados",
+                "solicitar ampliación temporal de cuota"
+            ],
+            "posible_causa": null,
+            "solucion_recomendada": null,
+            "articulos_relevantes_corpus": [
+                "KB-EVAL-004"
+            ],
+            "articulos_fuera_corpus": [],
+            "ultimo_intento": {
+                "intento": 1,
+                "id_evaluacion_rag": 10,
+                "estado": "error",
+                "error_mensaje": "Gemini respondió HTTP 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
+            }
+        },
+        {
+            "run_id": "u3-formal-reducido-2026-12-21",
+            "caso_id": "EVAL-009",
+            "metodo": "LLM_Sin_Contexto",
+            "repeticion": 1,
+            "intento": 1,
+            "intentos_realizados": 1,
+            "intentos_historial": [
+                {
+                    "intento": 1,
+                    "id_evaluacion_rag": 11,
+                    "estado": "exitosa",
+                    "error_mensaje": null
+                }
+            ],
+            "id_evaluacion_rag": 11,
+            "estado": "exitosa",
+            "error_mensaje": null,
+            "servicio_esperado": "SRV-COR",
+            "categoria_esperada": "Sincronización y Bloqueo de Correo",
+            "prioridad_esperada": "Baja",
+            "dificultad": "media",
+            "servicio_sugerido": "Cuentas de Usuario y Correo",
+            "categoria_sugerida": "Sincronización y Bloqueo de Correo",
+            "prioridad_sugerida": "Media",
+            "confianza": 85,
+            "tiempo_procesamiento_ms": 16097,
+            "tokens_entrada": 623,
+            "tokens_salida": 345,
+            "proveedor": "Google",
+            "modelo_utilizado": "gemini-helium",
+            "fuentes": [],
+            "fuentes_detalle": [],
+            "articulos_relevantes": [
+                "KB-EVAL-004"
+            ],
+            "puntos_clave": [
+                "depurar adjuntos pesados",
+                "vaciar carpeta de eliminados",
+                "solicitar ampliación temporal de cuota"
+            ],
+            "posible_causa": "El buzón de correo electrónico ha alcanzado o superado el límite de cuota de almacenamiento asignado, lo que impide enviar mensajes (especialmente con adjuntos grandes). Además, los archivos podrían estar superando el tamaño máximo permitido por mensaje.",
+            "solucion_recomendada": "1. Vaciar permanentemente las carpetas de Papelera (Elementos eliminados) y Correo no deseado (Spam), ya que suelen seguir ocupando cuota.\n2. Identificar y eliminar correos antiguos con archivos adjuntos pesados en la Bandeja de entrada y en Elementos enviados.\n3. Respaldar previamente en el equipo local o en un servicio de almacenamiento en la nube autorizado los archivos adjuntos o mensajes que sea necesario conservar.\n4. Para enviar archivos pesados, subirlos a una plataforma de almacenamiento en la nube autorizada por la institución y compartir el enlace en el cuerpo del correo en lugar de adjuntarlos directamente.\n5. Esperar unos minutos para que el servidor actualice la cuota disponible, cerrar y volver a iniciar sesión en el correo, y probar nuevamente el envío.\n6. Si el almacenamiento continúa apareciendo lleno o no es posible reducirlo por requerimientos laborales/académicos, solicitar a soporte técnico la revisión de la cuota o del estado del buzón.",
+            "articulos_relevantes_corpus": [],
+            "articulos_fuera_corpus": [],
+            "ultimo_intento": {
+                "intento": 1,
+                "id_evaluacion_rag": 11,
+                "estado": "exitosa",
+                "error_mensaje": null
+            }
+        },
+        {
+            "run_id": "u3-formal-reducido-2026-12-21",
+            "caso_id": "EVAL-009",
+            "metodo": "Recuperacion_KB",
+            "repeticion": 1,
+            "intento": 1,
+            "intentos_realizados": 1,
+            "intentos_historial": [
+                {
+                    "intento": 1,
+                    "id_evaluacion_rag": 12,
+                    "estado": "exitosa",
+                    "error_mensaje": null
+                }
+            ],
+            "id_evaluacion_rag": 12,
+            "estado": "exitosa",
+            "error_mensaje": null,
+            "servicio_esperado": "SRV-COR",
+            "categoria_esperada": "Sincronización y Bloqueo de Correo",
+            "prioridad_esperada": "Baja",
+            "dificultad": "media",
+            "servicio_sugerido": "Cuentas de Usuario y Correo",
+            "categoria_sugerida": "Sincronización y Bloqueo de Correo",
+            "prioridad_sugerida": null,
+            "confianza": null,
+            "tiempo_procesamiento_ms": 81,
+            "tokens_entrada": null,
+            "tokens_salida": null,
+            "proveedor": null,
+            "modelo_utilizado": null,
+            "fuentes": [
+                "KB-EVAL-004",
+                "KB-EVAL-006",
+                "KB-EVAL-005",
+                "KB-EVAL-003",
+                "KB-EVAL-012"
+            ],
+            "fuentes_detalle": [
+                {
+                    "codigo_articulo": "KB-EVAL-004",
+                    "posicion": 1,
+                    "score": 22.4472
+                },
+                {
+                    "codigo_articulo": "KB-EVAL-006",
+                    "posicion": 2,
+                    "score": 4.8868
+                },
+                {
+                    "codigo_articulo": "KB-EVAL-005",
+                    "posicion": 3,
+                    "score": 2.7187
+                },
+                {
+                    "codigo_articulo": "KB-EVAL-003",
+                    "posicion": 4,
+                    "score": 3.3791
+                },
+                {
+                    "codigo_articulo": "KB-EVAL-012",
+                    "posicion": 5,
+                    "score": 0.9106
+                }
+            ],
+            "articulos_relevantes": [
+                "KB-EVAL-004"
+            ],
+            "puntos_clave": [
+                "depurar adjuntos pesados",
+                "vaciar carpeta de eliminados",
+                "solicitar ampliación temporal de cuota"
+            ],
+            "posible_causa": "El usuario no recibe ni envía correos y el cliente Outlook muestra un aviso de buzón lleno o cuota de almacenamiento excedida.",
+            "solucion_recomendada": "1. Revisar el uso de la cuota en el panel de correo institucional.\n2. Ordenar los mensajes por tamaño y depurar adjuntos pesados.\n3. Vaciar la carpeta de elementos eliminados.\n4. Si persiste, solicitar una ampliación temporal de cuota.",
+            "articulos_relevantes_corpus": [
+                "KB-EVAL-004"
+            ],
+            "articulos_fuera_corpus": [],
+            "ultimo_intento": {
+                "intento": 1,
+                "id_evaluacion_rag": 12,
+                "estado": "exitosa",
+                "error_mensaje": null
+            }
+        },
+        {
+            "run_id": "u3-formal-reducido-2026-12-21",
+            "caso_id": "EVAL-012",
+            "metodo": "Asistente_RAG",
+            "repeticion": 1,
+            "intento": 1,
+            "intentos_realizados": 1,
+            "intentos_historial": [
+                {
+                    "intento": 1,
+                    "id_evaluacion_rag": 13,
+                    "estado": "error",
+                    "error_mensaje": "No se pudo conectar con Gemini: cURL error 28: Operation timed out after 45013 milliseconds with 0 bytes received (see https://curl.se/libcurl/c/libcurl-errors.html) for https://generativelanguage.googleapis.com/v1beta/models/gemini-helium:generateContent"
+                }
+            ],
+            "id_evaluacion_rag": 13,
+            "estado": "error",
+            "error_mensaje": "No se pudo conectar con Gemini: cURL error 28: Operation timed out after 45013 milliseconds with 0 bytes received (see https://curl.se/libcurl/c/libcurl-errors.html) for https://generativelanguage.googleapis.com/v1beta/models/gemini-helium:generateContent",
+            "servicio_esperado": "SRV-RED",
+            "categoria_esperada": "Caída de Conectividad / Sin Internet",
+            "prioridad_esperada": "Alta",
+            "dificultad": "facil",
+            "servicio_sugerido": null,
+            "categoria_sugerida": null,
+            "prioridad_sugerida": null,
+            "confianza": null,
+            "tiempo_procesamiento_ms": 45102,
+            "tokens_entrada": null,
+            "tokens_salida": null,
+            "proveedor": "Google",
+            "modelo_utilizado": "gemini-helium",
+            "fuentes": [
+                "KB-EVAL-008",
+                "KB-EVAL-007",
+                "KB-EVAL-009",
+                "KB-EVAL-017",
+                "KB-EVAL-012"
+            ],
+            "fuentes_detalle": [
+                {
+                    "codigo_articulo": "KB-EVAL-008",
+                    "posicion": 1,
+                    "score": 17.1431
+                },
+                {
+                    "codigo_articulo": "KB-EVAL-007",
+                    "posicion": 2,
+                    "score": 2.1099
+                },
+                {
+                    "codigo_articulo": "KB-EVAL-009",
+                    "posicion": 3,
+                    "score": 0.9463
+                },
+                {
+                    "codigo_articulo": "KB-EVAL-017",
+                    "posicion": 4,
+                    "score": 4.2353
+                },
+                {
+                    "codigo_articulo": "KB-EVAL-012",
+                    "posicion": 5,
+                    "score": 3.4477
+                }
+            ],
+            "articulos_relevantes": [
+                "KB-EVAL-008"
+            ],
+            "puntos_clave": [
+                "revisar cable y luces Link/Act de la roseta",
+                "probar otro puerto del switch",
+                "verificar VLAN del puerto"
+            ],
+            "posible_causa": null,
+            "solucion_recomendada": null,
+            "articulos_relevantes_corpus": [
+                "KB-EVAL-008"
+            ],
+            "articulos_fuera_corpus": [],
+            "ultimo_intento": {
+                "intento": 1,
+                "id_evaluacion_rag": 13,
+                "estado": "error",
+                "error_mensaje": "No se pudo conectar con Gemini: cURL error 28: Operation timed out after 45013 milliseconds with 0 bytes received (see https://curl.se/libcurl/c/libcurl-errors.html) for https://generativelanguage.googleapis.com/v1beta/models/gemini-helium:generateContent"
+            }
+        },
+        {
+            "run_id": "u3-formal-reducido-2026-12-21",
+            "caso_id": "EVAL-012",
+            "metodo": "LLM_Sin_Contexto",
+            "repeticion": 1,
+            "intento": 1,
+            "intentos_realizados": 1,
+            "intentos_historial": [
+                {
+                    "intento": 1,
+                    "id_evaluacion_rag": 14,
+                    "estado": "error",
+                    "error_mensaje": "No se pudo conectar con Gemini: cURL error 28: Operation timed out after 45014 milliseconds with 0 bytes received (see https://curl.se/libcurl/c/libcurl-errors.html) for https://generativelanguage.googleapis.com/v1beta/models/gemini-helium:generateContent"
+                }
+            ],
+            "id_evaluacion_rag": 14,
+            "estado": "error",
+            "error_mensaje": "No se pudo conectar con Gemini: cURL error 28: Operation timed out after 45014 milliseconds with 0 bytes received (see https://curl.se/libcurl/c/libcurl-errors.html) for https://generativelanguage.googleapis.com/v1beta/models/gemini-helium:generateContent",
+            "servicio_esperado": "SRV-RED",
+            "categoria_esperada": "Caída de Conectividad / Sin Internet",
+            "prioridad_esperada": "Alta",
+            "dificultad": "facil",
+            "servicio_sugerido": null,
+            "categoria_sugerida": null,
+            "prioridad_sugerida": null,
+            "confianza": null,
+            "tiempo_procesamiento_ms": 45025,
+            "tokens_entrada": null,
+            "tokens_salida": null,
+            "proveedor": "Google",
+            "modelo_utilizado": "gemini-helium",
+            "fuentes": [],
+            "fuentes_detalle": [],
+            "articulos_relevantes": [
+                "KB-EVAL-008"
+            ],
+            "puntos_clave": [
+                "revisar cable y luces Link/Act de la roseta",
+                "probar otro puerto del switch",
+                "verificar VLAN del puerto"
+            ],
+            "posible_causa": null,
+            "solucion_recomendada": null,
+            "articulos_relevantes_corpus": [],
+            "articulos_fuera_corpus": [],
+            "ultimo_intento": {
+                "intento": 1,
+                "id_evaluacion_rag": 14,
+                "estado": "error",
+                "error_mensaje": "No se pudo conectar con Gemini: cURL error 28: Operation timed out after 45014 milliseconds with 0 bytes received (see https://curl.se/libcurl/c/libcurl-errors.html) for https://generativelanguage.googleapis.com/v1beta/models/gemini-helium:generateContent"
+            }
+        },
+        {
+            "run_id": "u3-formal-reducido-2026-12-21",
+            "caso_id": "EVAL-012",
+            "metodo": "Recuperacion_KB",
+            "repeticion": 1,
+            "intento": 1,
+            "intentos_realizados": 1,
+            "intentos_historial": [
+                {
+                    "intento": 1,
+                    "id_evaluacion_rag": 15,
+                    "estado": "exitosa",
+                    "error_mensaje": null
+                }
+            ],
+            "id_evaluacion_rag": 15,
+            "estado": "exitosa",
+            "error_mensaje": null,
+            "servicio_esperado": "SRV-RED",
+            "categoria_esperada": "Caída de Conectividad / Sin Internet",
+            "prioridad_esperada": "Alta",
+            "dificultad": "facil",
+            "servicio_sugerido": "Redes y Conectividad",
+            "categoria_sugerida": "Caída de Conectividad / Sin Internet",
+            "prioridad_sugerida": null,
+            "confianza": null,
+            "tiempo_procesamiento_ms": 87,
+            "tokens_entrada": null,
+            "tokens_salida": null,
+            "proveedor": null,
+            "modelo_utilizado": null,
+            "fuentes": [
+                "KB-EVAL-008",
+                "KB-EVAL-007",
+                "KB-EVAL-009",
+                "KB-EVAL-017",
+                "KB-EVAL-012"
+            ],
+            "fuentes_detalle": [
+                {
+                    "codigo_articulo": "KB-EVAL-008",
+                    "posicion": 1,
+                    "score": 17.1431
+                },
+                {
+                    "codigo_articulo": "KB-EVAL-007",
+                    "posicion": 2,
+                    "score": 2.1099
+                },
+                {
+                    "codigo_articulo": "KB-EVAL-009",
+                    "posicion": 3,
+                    "score": 0.9463
+                },
+                {
+                    "codigo_articulo": "KB-EVAL-017",
+                    "posicion": 4,
+                    "score": 4.2353
+                },
+                {
+                    "codigo_articulo": "KB-EVAL-012",
+                    "posicion": 5,
+                    "score": 3.4477
+                }
+            ],
+            "articulos_relevantes": [
+                "KB-EVAL-008"
+            ],
+            "puntos_clave": [
+                "revisar cable y luces Link/Act de la roseta",
+                "probar otro puerto del switch",
+                "verificar VLAN del puerto"
+            ],
+            "posible_causa": "La computadora de la oficina no tiene conexión por cable, la roseta RJ45 no muestra luces de enlace y el puerto del switch aparece inactivo.",
+            "solucion_recomendada": "1. Revisar el cable de red y las luces Link/Act de la roseta.\n2. Probar otro cable y otro puerto del switch de distribución.\n3. Verificar que el puerto esté habilitado y asignado a la VLAN correcta.\n4. Confirmar la conectividad con ping a la puerta de enlace.",
+            "articulos_relevantes_corpus": [
+                "KB-EVAL-008"
+            ],
+            "articulos_fuera_corpus": [],
+            "ultimo_intento": {
+                "intento": 1,
+                "id_evaluacion_rag": 15,
+                "estado": "exitosa",
+                "error_mensaje": null
+            }
+        },
+        {
+            "run_id": "u3-formal-reducido-2026-12-21",
+            "caso_id": "EVAL-015",
+            "metodo": "Asistente_RAG",
+            "repeticion": 1,
+            "intento": 1,
+            "intentos_realizados": 1,
+            "intentos_historial": [
+                {
+                    "intento": 1,
+                    "id_evaluacion_rag": 16,
+                    "estado": "error",
+                    "error_mensaje": "No se pudo conectar con Gemini: cURL error 28: Operation timed out after 45011 milliseconds with 0 bytes received (see https://curl.se/libcurl/c/libcurl-errors.html) for https://generativelanguage.googleapis.com/v1beta/models/gemini-helium:generateContent"
+                }
+            ],
+            "id_evaluacion_rag": 16,
+            "estado": "error",
+            "error_mensaje": "No se pudo conectar con Gemini: cURL error 28: Operation timed out after 45011 milliseconds with 0 bytes received (see https://curl.se/libcurl/c/libcurl-errors.html) for https://generativelanguage.googleapis.com/v1beta/models/gemini-helium:generateContent",
+            "servicio_esperado": "SRV-RED",
+            "categoria_esperada": "Caída de Conectividad / Sin Internet",
+            "prioridad_esperada": "Crítica",
+            "dificultad": "dificil",
+            "servicio_sugerido": null,
+            "categoria_sugerida": null,
+            "prioridad_sugerida": null,
+            "confianza": null,
+            "tiempo_procesamiento_ms": 45064,
+            "tokens_entrada": null,
+            "tokens_salida": null,
+            "proveedor": "Google",
+            "modelo_utilizado": "gemini-helium",
+            "fuentes": [
+                "KB-EVAL-008",
+                "KB-EVAL-007",
+                "KB-EVAL-009",
+                "KB-EVAL-017",
+                "KB-EVAL-010"
+            ],
+            "fuentes_detalle": [
+                {
+                    "codigo_articulo": "KB-EVAL-008",
+                    "posicion": 1,
+                    "score": 5.9441
+                },
+                {
+                    "codigo_articulo": "KB-EVAL-007",
+                    "posicion": 2,
+                    "score": 1.7737
+                },
+                {
+                    "codigo_articulo": "KB-EVAL-009",
+                    "posicion": 3,
+                    "score": 0.9225
+                },
+                {
+                    "codigo_articulo": "KB-EVAL-017",
+                    "posicion": 4,
+                    "score": 4.6431
+                },
+                {
+                    "codigo_articulo": "KB-EVAL-010",
+                    "posicion": 5,
+                    "score": 1.8404
+                }
+            ],
+            "articulos_relevantes": [
+                "KB-EVAL-008",
+                "KB-EVAL-007"
+            ],
+            "puntos_clave": [
+                "revisar puertos y VLAN del switch",
+                "verificar cableado y rosetas",
+                "revisar asignación DHCP de la Wi-Fi"
+            ],
+            "posible_causa": null,
+            "solucion_recomendada": null,
+            "articulos_relevantes_corpus": [
+                "KB-EVAL-008",
+                "KB-EVAL-007"
+            ],
+            "articulos_fuera_corpus": [],
+            "ultimo_intento": {
+                "intento": 1,
+                "id_evaluacion_rag": 16,
+                "estado": "error",
+                "error_mensaje": "No se pudo conectar con Gemini: cURL error 28: Operation timed out after 45011 milliseconds with 0 bytes received (see https://curl.se/libcurl/c/libcurl-errors.html) for https://generativelanguage.googleapis.com/v1beta/models/gemini-helium:generateContent"
+            }
+        },
+        {
+            "run_id": "u3-formal-reducido-2026-12-21",
+            "caso_id": "EVAL-015",
+            "metodo": "LLM_Sin_Contexto",
+            "repeticion": 1,
+            "intento": 1,
+            "intentos_realizados": 1,
+            "intentos_historial": [
+                {
+                    "intento": 1,
+                    "id_evaluacion_rag": 17,
+                    "estado": "error",
+                    "error_mensaje": "Gemini respondió HTTP 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
+                }
+            ],
+            "id_evaluacion_rag": 17,
+            "estado": "error",
+            "error_mensaje": "Gemini respondió HTTP 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+            "servicio_esperado": "SRV-RED",
+            "categoria_esperada": "Caída de Conectividad / Sin Internet",
+            "prioridad_esperada": "Crítica",
+            "dificultad": "dificil",
+            "servicio_sugerido": null,
+            "categoria_sugerida": null,
+            "prioridad_sugerida": null,
+            "confianza": null,
+            "tiempo_procesamiento_ms": 1158,
+            "tokens_entrada": null,
+            "tokens_salida": null,
+            "proveedor": "Google",
+            "modelo_utilizado": "gemini-helium",
+            "fuentes": [],
+            "fuentes_detalle": [],
+            "articulos_relevantes": [
+                "KB-EVAL-008",
+                "KB-EVAL-007"
+            ],
+            "puntos_clave": [
+                "revisar puertos y VLAN del switch",
+                "verificar cableado y rosetas",
+                "revisar asignación DHCP de la Wi-Fi"
+            ],
+            "posible_causa": null,
+            "solucion_recomendada": null,
+            "articulos_relevantes_corpus": [],
+            "articulos_fuera_corpus": [],
+            "ultimo_intento": {
+                "intento": 1,
+                "id_evaluacion_rag": 17,
+                "estado": "error",
+                "error_mensaje": "Gemini respondió HTTP 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
+            }
+        },
+        {
+            "run_id": "u3-formal-reducido-2026-12-21",
+            "caso_id": "EVAL-015",
+            "metodo": "Recuperacion_KB",
+            "repeticion": 1,
+            "intento": 1,
+            "intentos_realizados": 1,
+            "intentos_historial": [
+                {
+                    "intento": 1,
+                    "id_evaluacion_rag": 18,
+                    "estado": "exitosa",
+                    "error_mensaje": null
+                }
+            ],
+            "id_evaluacion_rag": 18,
+            "estado": "exitosa",
+            "error_mensaje": null,
+            "servicio_esperado": "SRV-RED",
+            "categoria_esperada": "Caída de Conectividad / Sin Internet",
+            "prioridad_esperada": "Crítica",
+            "dificultad": "dificil",
+            "servicio_sugerido": "Redes y Conectividad",
+            "categoria_sugerida": "Caída de Conectividad / Sin Internet",
+            "prioridad_sugerida": null,
+            "confianza": null,
+            "tiempo_procesamiento_ms": 57,
+            "tokens_entrada": null,
+            "tokens_salida": null,
+            "proveedor": null,
+            "modelo_utilizado": null,
+            "fuentes": [
+                "KB-EVAL-008",
+                "KB-EVAL-007",
+                "KB-EVAL-009",
+                "KB-EVAL-017",
+                "KB-EVAL-010"
+            ],
+            "fuentes_detalle": [
+                {
+                    "codigo_articulo": "KB-EVAL-008",
+                    "posicion": 1,
+                    "score": 5.9441
+                },
+                {
+                    "codigo_articulo": "KB-EVAL-007",
+                    "posicion": 2,
+                    "score": 1.7737
+                },
+                {
+                    "codigo_articulo": "KB-EVAL-009",
+                    "posicion": 3,
+                    "score": 0.9225
+                },
+                {
+                    "codigo_articulo": "KB-EVAL-017",
+                    "posicion": 4,
+                    "score": 4.6431
+                },
+                {
+                    "codigo_articulo": "KB-EVAL-010",
+                    "posicion": 5,
+                    "score": 1.8404
+                }
+            ],
+            "articulos_relevantes": [
+                "KB-EVAL-008",
+                "KB-EVAL-007"
+            ],
+            "puntos_clave": [
+                "revisar puertos y VLAN del switch",
+                "verificar cableado y rosetas",
+                "revisar asignación DHCP de la Wi-Fi"
+            ],
+            "posible_causa": "La computadora de la oficina no tiene conexión por cable, la roseta RJ45 no muestra luces de enlace y el puerto del switch aparece inactivo.",
+            "solucion_recomendada": "1. Revisar el cable de red y las luces Link/Act de la roseta.\n2. Probar otro cable y otro puerto del switch de distribución.\n3. Verificar que el puerto esté habilitado y asignado a la VLAN correcta.\n4. Confirmar la conectividad con ping a la puerta de enlace.",
+            "articulos_relevantes_corpus": [
+                "KB-EVAL-008",
+                "KB-EVAL-007"
+            ],
+            "articulos_fuera_corpus": [],
+            "ultimo_intento": {
+                "intento": 1,
+                "id_evaluacion_rag": 18,
+                "estado": "exitosa",
+                "error_mensaje": null
+            }
+        },
+        {
+            "run_id": "u3-formal-reducido-2026-12-21",
+            "caso_id": "EVAL-017",
+            "metodo": "Asistente_RAG",
+            "repeticion": 1,
+            "intento": 1,
+            "intentos_realizados": 1,
+            "intentos_historial": [
+                {
+                    "intento": 1,
+                    "id_evaluacion_rag": 19,
+                    "estado": "error",
+                    "error_mensaje": "Gemini respondió HTTP 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
+                }
+            ],
+            "id_evaluacion_rag": 19,
+            "estado": "error",
+            "error_mensaje": "Gemini respondió HTTP 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+            "servicio_esperado": "SRV-EQU",
+            "categoria_esperada": "Falla de Hardware / No Enciende",
+            "prioridad_esperada": "Media",
+            "dificultad": "facil",
+            "servicio_sugerido": null,
+            "categoria_sugerida": null,
+            "prioridad_sugerida": null,
+            "confianza": null,
+            "tiempo_procesamiento_ms": 24993,
+            "tokens_entrada": null,
+            "tokens_salida": null,
+            "proveedor": "Google",
+            "modelo_utilizado": "gemini-helium",
+            "fuentes": [
+                "KB-EVAL-011",
+                "KB-EVAL-012",
+                "KB-EVAL-010"
+            ],
+            "fuentes_detalle": [
+                {
+                    "codigo_articulo": "KB-EVAL-011",
+                    "posicion": 1,
+                    "score": 32.4248
+                },
+                {
+                    "codigo_articulo": "KB-EVAL-012",
+                    "posicion": 2,
+                    "score": 0.9106
+                },
+                {
+                    "codigo_articulo": "KB-EVAL-010",
+                    "posicion": 3,
+                    "score": null
+                }
+            ],
+            "articulos_relevantes": [
+                "KB-EVAL-011"
+            ],
+            "puntos_clave": [
+                "limpiar rejillas y ventilador",
+                "revisar pasta térmica",
+                "monitorear temperatura del procesador"
+            ],
+            "posible_causa": null,
+            "solucion_recomendada": null,
+            "articulos_relevantes_corpus": [
+                "KB-EVAL-011"
+            ],
+            "articulos_fuera_corpus": [],
+            "ultimo_intento": {
+                "intento": 1,
+                "id_evaluacion_rag": 19,
+                "estado": "error",
+                "error_mensaje": "Gemini respondió HTTP 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
+            }
+        },
+        {
+            "run_id": "u3-formal-reducido-2026-12-21",
+            "caso_id": "EVAL-017",
+            "metodo": "LLM_Sin_Contexto",
+            "repeticion": 1,
+            "intento": 1,
+            "intentos_realizados": 1,
+            "intentos_historial": [
+                {
+                    "intento": 1,
+                    "id_evaluacion_rag": 20,
+                    "estado": "error",
+                    "error_mensaje": "Gemini respondió HTTP 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
+                }
+            ],
+            "id_evaluacion_rag": 20,
+            "estado": "error",
+            "error_mensaje": "Gemini respondió HTTP 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+            "servicio_esperado": "SRV-EQU",
+            "categoria_esperada": "Falla de Hardware / No Enciende",
+            "prioridad_esperada": "Media",
+            "dificultad": "facil",
+            "servicio_sugerido": null,
+            "categoria_sugerida": null,
+            "prioridad_sugerida": null,
+            "confianza": null,
+            "tiempo_procesamiento_ms": 3709,
+            "tokens_entrada": null,
+            "tokens_salida": null,
+            "proveedor": "Google",
+            "modelo_utilizado": "gemini-helium",
+            "fuentes": [],
+            "fuentes_detalle": [],
+            "articulos_relevantes": [
+                "KB-EVAL-011"
+            ],
+            "puntos_clave": [
+                "limpiar rejillas y ventilador",
+                "revisar pasta térmica",
+                "monitorear temperatura del procesador"
+            ],
+            "posible_causa": null,
+            "solucion_recomendada": null,
+            "articulos_relevantes_corpus": [],
+            "articulos_fuera_corpus": [],
+            "ultimo_intento": {
+                "intento": 1,
+                "id_evaluacion_rag": 20,
+                "estado": "error",
+                "error_mensaje": "Gemini respondió HTTP 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
+            }
+        },
+        {
+            "run_id": "u3-formal-reducido-2026-12-21",
+            "caso_id": "EVAL-017",
+            "metodo": "Recuperacion_KB",
+            "repeticion": 1,
+            "intento": 1,
+            "intentos_realizados": 1,
+            "intentos_historial": [
+                {
+                    "intento": 1,
+                    "id_evaluacion_rag": 21,
+                    "estado": "exitosa",
+                    "error_mensaje": null
+                }
+            ],
+            "id_evaluacion_rag": 21,
+            "estado": "exitosa",
+            "error_mensaje": null,
+            "servicio_esperado": "SRV-EQU",
+            "categoria_esperada": "Falla de Hardware / No Enciende",
+            "prioridad_esperada": "Media",
+            "dificultad": "facil",
+            "servicio_sugerido": "Equipos Informáticos",
+            "categoria_sugerida": "Falla de Hardware / No Enciende",
+            "prioridad_sugerida": null,
+            "confianza": null,
+            "tiempo_procesamiento_ms": 64,
+            "tokens_entrada": null,
+            "tokens_salida": null,
+            "proveedor": null,
+            "modelo_utilizado": null,
+            "fuentes": [
+                "KB-EVAL-011",
+                "KB-EVAL-012",
+                "KB-EVAL-010"
+            ],
+            "fuentes_detalle": [
+                {
+                    "codigo_articulo": "KB-EVAL-011",
+                    "posicion": 1,
+                    "score": 32.4248
+                },
+                {
+                    "codigo_articulo": "KB-EVAL-012",
+                    "posicion": 2,
+                    "score": 0.9106
+                },
+                {
+                    "codigo_articulo": "KB-EVAL-010",
+                    "posicion": 3,
+                    "score": null
+                }
+            ],
+            "articulos_relevantes": [
+                "KB-EVAL-011"
+            ],
+            "puntos_clave": [
+                "limpiar rejillas y ventilador",
+                "revisar pasta térmica",
+                "monitorear temperatura del procesador"
+            ],
+            "posible_causa": "La laptop se apaga repentinamente después de unos minutos de uso, el ventilador suena fuerte y la base está muy caliente.",
+            "solucion_recomendada": "1. Revisar las rejillas de ventilación y retirar el polvo con aire comprimido.\n2. Verificar que el ventilador gire y que la pasta térmica esté en buen estado.\n3. Monitorear la temperatura del procesador.\n4. Si persiste, reemplazar el ventilador o el disipador.",
+            "articulos_relevantes_corpus": [
+                "KB-EVAL-011"
+            ],
+            "articulos_fuera_corpus": [],
+            "ultimo_intento": {
+                "intento": 1,
+                "id_evaluacion_rag": 21,
+                "estado": "exitosa",
+                "error_mensaje": null
+            }
+        },
+        {
+            "run_id": "u3-formal-reducido-2026-12-21",
+            "caso_id": "EVAL-025",
+            "metodo": "Asistente_RAG",
+            "repeticion": 1,
+            "intento": 1,
+            "intentos_realizados": 1,
+            "intentos_historial": [
+                {
+                    "intento": 1,
+                    "id_evaluacion_rag": 22,
+                    "estado": "error",
+                    "error_mensaje": "No se pudo conectar con Gemini: cURL error 28: Operation timed out after 45013 milliseconds with 0 bytes received (see https://curl.se/libcurl/c/libcurl-errors.html) for https://generativelanguage.googleapis.com/v1beta/models/gemini-helium:generateContent"
+                }
+            ],
+            "id_evaluacion_rag": 22,
+            "estado": "error",
+            "error_mensaje": "No se pudo conectar con Gemini: cURL error 28: Operation timed out after 45013 milliseconds with 0 bytes received (see https://curl.se/libcurl/c/libcurl-errors.html) for https://generativelanguage.googleapis.com/v1beta/models/gemini-helium:generateContent",
+            "servicio_esperado": "SRV-SW",
+            "categoria_esperada": "Instalación o Error de Software",
+            "prioridad_esperada": "Alta",
+            "dificultad": "dificil",
+            "servicio_sugerido": null,
+            "categoria_sugerida": null,
+            "prioridad_sugerida": null,
+            "confianza": null,
+            "tiempo_procesamiento_ms": 45101,
+            "tokens_entrada": null,
+            "tokens_salida": null,
+            "proveedor": "Google",
+            "modelo_utilizado": "gemini-helium",
+            "fuentes": [
+                "KB-EVAL-015",
+                "KB-EVAL-013",
+                "KB-EVAL-014",
+                "KB-EVAL-009",
+                "KB-EVAL-010"
+            ],
+            "fuentes_detalle": [
+                {
+                    "codigo_articulo": "KB-EVAL-015",
+                    "posicion": 1,
+                    "score": 29.7119
+                },
+                {
+                    "codigo_articulo": "KB-EVAL-013",
+                    "posicion": 2,
+                    "score": 8.4841
+                },
+                {
+                    "codigo_articulo": "KB-EVAL-014",
+                    "posicion": 3,
+                    "score": 1.5161
+                },
+                {
+                    "codigo_articulo": "KB-EVAL-009",
+                    "posicion": 4,
+                    "score": 5.3446
+                },
+                {
+                    "codigo_articulo": "KB-EVAL-010",
+                    "posicion": 5,
+                    "score": 0.9344
+                }
+            ],
+            "articulos_relevantes": [
+                "KB-EVAL-015",
+                "KB-EVAL-013"
+            ],
+            "puntos_clave": [
+                "ejecutar instalador con privilegios elevados",
+                "renovar licencia del antivirus",
+                "actualizar definiciones y verificar requisitos"
+            ],
+            "posible_causa": null,
+            "solucion_recomendada": null,
+            "articulos_relevantes_corpus": [
+                "KB-EVAL-015",
+                "KB-EVAL-013"
+            ],
+            "articulos_fuera_corpus": [],
+            "ultimo_intento": {
+                "intento": 1,
+                "id_evaluacion_rag": 22,
+                "estado": "error",
+                "error_mensaje": "No se pudo conectar con Gemini: cURL error 28: Operation timed out after 45013 milliseconds with 0 bytes received (see https://curl.se/libcurl/c/libcurl-errors.html) for https://generativelanguage.googleapis.com/v1beta/models/gemini-helium:generateContent"
+            }
+        },
+        {
+            "run_id": "u3-formal-reducido-2026-12-21",
+            "caso_id": "EVAL-025",
+            "metodo": "LLM_Sin_Contexto",
+            "repeticion": 1,
+            "intento": 1,
+            "intentos_realizados": 1,
+            "intentos_historial": [
+                {
+                    "intento": 1,
+                    "id_evaluacion_rag": 23,
+                    "estado": "error",
+                    "error_mensaje": "Gemini respondió HTTP 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
+                }
+            ],
+            "id_evaluacion_rag": 23,
+            "estado": "error",
+            "error_mensaje": "Gemini respondió HTTP 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+            "servicio_esperado": "SRV-SW",
+            "categoria_esperada": "Instalación o Error de Software",
+            "prioridad_esperada": "Alta",
+            "dificultad": "dificil",
+            "servicio_sugerido": null,
+            "categoria_sugerida": null,
+            "prioridad_sugerida": null,
+            "confianza": null,
+            "tiempo_procesamiento_ms": 3916,
+            "tokens_entrada": null,
+            "tokens_salida": null,
+            "proveedor": "Google",
+            "modelo_utilizado": "gemini-helium",
+            "fuentes": [],
+            "fuentes_detalle": [],
+            "articulos_relevantes": [
+                "KB-EVAL-015",
+                "KB-EVAL-013"
+            ],
+            "puntos_clave": [
+                "ejecutar instalador con privilegios elevados",
+                "renovar licencia del antivirus",
+                "actualizar definiciones y verificar requisitos"
+            ],
+            "posible_causa": null,
+            "solucion_recomendada": null,
+            "articulos_relevantes_corpus": [],
+            "articulos_fuera_corpus": [],
+            "ultimo_intento": {
+                "intento": 1,
+                "id_evaluacion_rag": 23,
+                "estado": "error",
+                "error_mensaje": "Gemini respondió HTTP 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
+            }
+        },
+        {
+            "run_id": "u3-formal-reducido-2026-12-21",
+            "caso_id": "EVAL-025",
+            "metodo": "Recuperacion_KB",
+            "repeticion": 1,
+            "intento": 1,
+            "intentos_realizados": 1,
+            "intentos_historial": [
+                {
+                    "intento": 1,
+                    "id_evaluacion_rag": 24,
+                    "estado": "exitosa",
+                    "error_mensaje": null
+                }
+            ],
+            "id_evaluacion_rag": 24,
+            "estado": "exitosa",
+            "error_mensaje": null,
+            "servicio_esperado": "SRV-SW",
+            "categoria_esperada": "Instalación o Error de Software",
+            "prioridad_esperada": "Alta",
+            "dificultad": "dificil",
+            "servicio_sugerido": "Software y Licencias",
+            "categoria_sugerida": "Instalación o Error de Software",
+            "prioridad_sugerida": null,
+            "confianza": null,
+            "tiempo_procesamiento_ms": 82,
+            "tokens_entrada": null,
+            "tokens_salida": null,
+            "proveedor": null,
+            "modelo_utilizado": null,
+            "fuentes": [
+                "KB-EVAL-015",
+                "KB-EVAL-013",
+                "KB-EVAL-014",
+                "KB-EVAL-009",
+                "KB-EVAL-010"
+            ],
+            "fuentes_detalle": [
+                {
+                    "codigo_articulo": "KB-EVAL-015",
+                    "posicion": 1,
+                    "score": 29.7119
+                },
+                {
+                    "codigo_articulo": "KB-EVAL-013",
+                    "posicion": 2,
+                    "score": 8.4841
+                },
+                {
+                    "codigo_articulo": "KB-EVAL-014",
+                    "posicion": 3,
+                    "score": 1.5161
+                },
+                {
+                    "codigo_articulo": "KB-EVAL-009",
+                    "posicion": 4,
+                    "score": 5.3446
+                },
+                {
+                    "codigo_articulo": "KB-EVAL-010",
+                    "posicion": 5,
+                    "score": 0.9344
+                }
+            ],
+            "articulos_relevantes": [
+                "KB-EVAL-015",
+                "KB-EVAL-013"
+            ],
+            "puntos_clave": [
+                "ejecutar instalador con privilegios elevados",
+                "renovar licencia del antivirus",
+                "actualizar definiciones y verificar requisitos"
+            ],
+            "posible_causa": "El usuario intenta instalar un software de ingeniería como AutoCAD o MATLAB y la instalación falla con un mensaje de permisos insuficientes.",
+            "solucion_recomendada": "1. Confirmar que el usuario tenga rol de administrador local o use una cuenta de instalación.\n2. Ejecutar el instalador con la opción de privilegios elevados.\n3. Verificar los requisitos de disco y la versión compatible del sistema operativo.\n4. Instalar las licencias del software y probar el inicio.",
+            "articulos_relevantes_corpus": [
+                "KB-EVAL-015",
+                "KB-EVAL-013"
+            ],
+            "articulos_fuera_corpus": [],
+            "ultimo_intento": {
+                "intento": 1,
+                "id_evaluacion_rag": 24,
+                "estado": "exitosa",
+                "error_mensaje": null
+            }
+        },
+        {
+            "run_id": "u3-formal-reducido-2026-12-21",
+            "caso_id": "EVAL-028",
+            "metodo": "Asistente_RAG",
+            "repeticion": 1,
+            "intento": 1,
+            "intentos_realizados": 1,
+            "intentos_historial": [
+                {
+                    "intento": 1,
+                    "id_evaluacion_rag": 25,
+                    "estado": "error",
+                    "error_mensaje": "Gemini respondió HTTP 429: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 20, model: gemini-helium, description: Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\nPlease retry in 5h46m18.723539771s."
+                }
+            ],
+            "id_evaluacion_rag": 25,
+            "estado": "error",
+            "error_mensaje": "Gemini respondió HTTP 429: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 20, model: gemini-helium, description: Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\nPlease retry in 5h46m18.723539771s.",
+            "servicio_esperado": "SRV-IMP",
+            "categoria_esperada": "Atasco o Desconfiguración de Impresora",
+            "prioridad_esperada": "Baja",
+            "dificultad": "media",
+            "servicio_sugerido": null,
+            "categoria_sugerida": null,
+            "prioridad_sugerida": null,
+            "confianza": null,
+            "tiempo_procesamiento_ms": 654,
+            "tokens_entrada": null,
+            "tokens_salida": null,
+            "proveedor": "Google",
+            "modelo_utilizado": "gemini-helium",
+            "fuentes": [
+                "KB-EVAL-018",
+                "KB-EVAL-017",
+                "KB-EVAL-016",
+                "KB-EVAL-012",
+                "KB-EVAL-008"
+            ],
+            "fuentes_detalle": [
+                {
+                    "codigo_articulo": "KB-EVAL-018",
+                    "posicion": 1,
+                    "score": 34.1503
+                },
+                {
+                    "codigo_articulo": "KB-EVAL-017",
+                    "posicion": 2,
+                    "score": 4.3767
+                },
+                {
+                    "codigo_articulo": "KB-EVAL-016",
+                    "posicion": 3,
+                    "score": 4.3077
+                },
+                {
+                    "codigo_articulo": "KB-EVAL-012",
+                    "posicion": 4,
+                    "score": 0.9757
+                },
+                {
+                    "codigo_articulo": "KB-EVAL-008",
+                    "posicion": 5,
+                    "score": 0.6707
+                }
+            ],
+            "articulos_relevantes": [
+                "KB-EVAL-018"
+            ],
+            "puntos_clave": [
+                "revisar contactos y tóner",
+                "reemplazar tóner o unidad de imagen",
+                "reiniciar y calibrar la impresora"
+            ],
+            "posible_causa": null,
+            "solucion_recomendada": null,
+            "articulos_relevantes_corpus": [
+                "KB-EVAL-018"
+            ],
+            "articulos_fuera_corpus": [],
+            "ultimo_intento": {
+                "intento": 1,
+                "id_evaluacion_rag": 25,
+                "estado": "error",
+                "error_mensaje": "Gemini respondió HTTP 429: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 20, model: gemini-helium, description: Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\nPlease retry in 5h46m18.723539771s."
+            }
+        },
+        {
+            "run_id": "u3-formal-reducido-2026-12-21",
+            "caso_id": "EVAL-028",
+            "metodo": "LLM_Sin_Contexto",
+            "repeticion": 1,
+            "intento": 1,
+            "intentos_realizados": 1,
+            "intentos_historial": [
+                {
+                    "intento": 1,
+                    "id_evaluacion_rag": 26,
+                    "estado": "exitosa",
+                    "error_mensaje": null
+                }
+            ],
+            "id_evaluacion_rag": 26,
+            "estado": "exitosa",
+            "error_mensaje": null,
+            "servicio_esperado": "SRV-IMP",
+            "categoria_esperada": "Atasco o Desconfiguración de Impresora",
+            "prioridad_esperada": "Baja",
+            "dificultad": "media",
+            "servicio_sugerido": "Impresoras y Periféricos",
+            "categoria_sugerida": "Atasco o Desconfiguración de Impresora",
+            "prioridad_sugerida": "Media",
+            "confianza": 78,
+            "tiempo_procesamiento_ms": 26341,
+            "tokens_entrada": 632,
+            "tokens_salida": 398,
+            "proveedor": "Google",
+            "modelo_utilizado": "gemini-helium",
+            "fuentes": [],
+            "fuentes_detalle": [],
+            "articulos_relevantes": [
+                "KB-EVAL-018"
+            ],
+            "puntos_clave": [
+                "revisar contactos y tóner",
+                "reemplazar tóner o unidad de imagen",
+                "reiniciar y calibrar la impresora"
+            ],
+            "posible_causa": "El cartucho de tóner o la unidad de imagen (tambor) están agotados, mal asentados, tienen los contactos sucios o presentan un fallo en el chip o sensor que impide a la impresora reconocerlos correctamente.",
+            "solucion_recomendada": "1. Revisar el mensaje o código exacto en la pantalla de la impresora para confirmar si el equipo exige reemplazo de tóner, de la unidad de imagen o ambos. 2. Apagar la impresora y esperar unos segundos antes de volver a encenderla para descartar un error temporal. 3. Abrir la cubierta correspondiente, retirar con cuidado el cartucho de tóner y la unidad de imagen, e inspeccionar que no tengan sellos sin retirar, daños visibles ni acumulación excesiva de tóner. 4. Limpiar suavemente los contactos metálicos de los consumibles y del interior del equipo con un paño seco que no deje pelusa. 5. Reinstalar firmemente la unidad de imagen y el cartucho de tóner hasta asegurarse de que queden bien encajados. 6. Si el error continúa, reemplazar el consumible indicado (tóner o unidad de imagen) por uno compatible nuevo y verificar si es necesario restablecer el contador del tambor según el modelo del equipo. 7. Imprimir una página de prueba; si la incidencia persiste tras el reemplazo, escalar el equipo al área técnica o al proveedor de mantenimiento para revisión de sensores o hardware interno.",
+            "articulos_relevantes_corpus": [],
+            "articulos_fuera_corpus": [],
+            "ultimo_intento": {
+                "intento": 1,
+                "id_evaluacion_rag": 26,
+                "estado": "exitosa",
+                "error_mensaje": null
+            }
+        },
+        {
+            "run_id": "u3-formal-reducido-2026-12-21",
+            "caso_id": "EVAL-028",
+            "metodo": "Recuperacion_KB",
+            "repeticion": 1,
+            "intento": 1,
+            "intentos_realizados": 1,
+            "intentos_historial": [
+                {
+                    "intento": 1,
+                    "id_evaluacion_rag": 27,
+                    "estado": "exitosa",
+                    "error_mensaje": null
+                }
+            ],
+            "id_evaluacion_rag": 27,
+            "estado": "exitosa",
+            "error_mensaje": null,
+            "servicio_esperado": "SRV-IMP",
+            "categoria_esperada": "Atasco o Desconfiguración de Impresora",
+            "prioridad_esperada": "Baja",
+            "dificultad": "media",
+            "servicio_sugerido": "Impresoras y Periféricos",
+            "categoria_sugerida": "Atasco o Desconfiguración de Impresora",
+            "prioridad_sugerida": null,
+            "confianza": null,
+            "tiempo_procesamiento_ms": 56,
+            "tokens_entrada": null,
+            "tokens_salida": null,
+            "proveedor": null,
+            "modelo_utilizado": null,
+            "fuentes": [
+                "KB-EVAL-018",
+                "KB-EVAL-017",
+                "KB-EVAL-016",
+                "KB-EVAL-012",
+                "KB-EVAL-008"
+            ],
+            "fuentes_detalle": [
+                {
+                    "codigo_articulo": "KB-EVAL-018",
+                    "posicion": 1,
+                    "score": 34.1503
+                },
+                {
+                    "codigo_articulo": "KB-EVAL-017",
+                    "posicion": 2,
+                    "score": 4.3767
+                },
+                {
+                    "codigo_articulo": "KB-EVAL-016",
+                    "posicion": 3,
+                    "score": 4.3077
+                },
+                {
+                    "codigo_articulo": "KB-EVAL-012",
+                    "posicion": 4,
+                    "score": 0.9757
+                },
+                {
+                    "codigo_articulo": "KB-EVAL-008",
+                    "posicion": 5,
+                    "score": 0.6707
+                }
+            ],
+            "articulos_relevantes": [
+                "KB-EVAL-018"
+            ],
+            "puntos_clave": [
+                "revisar contactos y tóner",
+                "reemplazar tóner o unidad de imagen",
+                "reiniciar y calibrar la impresora"
+            ],
+            "posible_causa": "La impresora multifuncional muestra en pantalla un error de tóner o de unidad de imagen y detiene la impresión aunque haya papel.",
+            "solucion_recomendada": "1. Abrir la tapa y retirar el cartucho de tóner o la unidad de imagen.\n2. Verificar que el tóner tenga polvo y que los contactos estén limpios.\n3. Reinstalar o reemplazar el tóner o la unidad de imagen por un repuesto compatible.\n4. Reiniciar la impresora y completar el ciclo de calibración.",
+            "articulos_relevantes_corpus": [
+                "KB-EVAL-018"
+            ],
+            "articulos_fuera_corpus": [],
+            "ultimo_intento": {
+                "intento": 1,
+                "id_evaluacion_rag": 27,
+                "estado": "exitosa",
+                "error_mensaje": null
+            }
+        },
+        {
+            "run_id": "u3-formal-reducido-2026-12-21",
+            "caso_id": "EVAL-030",
+            "metodo": "Asistente_RAG",
+            "repeticion": 1,
+            "intento": 1,
+            "intentos_realizados": 1,
+            "intentos_historial": [
+                {
+                    "intento": 1,
+                    "id_evaluacion_rag": 28,
+                    "estado": "exitosa",
+                    "error_mensaje": null
+                }
+            ],
+            "id_evaluacion_rag": 28,
+            "estado": "exitosa",
+            "error_mensaje": null,
+            "servicio_esperado": "SRV-IMP",
+            "categoria_esperada": "Atasco o Desconfiguración de Impresora",
+            "prioridad_esperada": "Crítica",
+            "dificultad": "dificil",
+            "servicio_sugerido": "Impresoras y Periféricos",
+            "categoria_sugerida": "Atasco o Desconfiguración de Impresora",
+            "prioridad_sugerida": "Alta",
+            "confianza": 92,
+            "tiempo_procesamiento_ms": 9782,
+            "tokens_entrada": 1564,
+            "tokens_salida": 284,
+            "proveedor": "Google",
+            "modelo_utilizado": "gemini-helium",
+            "fuentes": [
+                "KB-EVAL-017",
+                "KB-EVAL-018",
+                "KB-EVAL-016",
+                "KB-EVAL-007",
+                "KB-EVAL-012"
+            ],
+            "fuentes_detalle": [
+                {
+                    "codigo_articulo": "KB-EVAL-017",
+                    "posicion": 1,
+                    "score": 10.2427
+                },
+                {
+                    "codigo_articulo": "KB-EVAL-018",
+                    "posicion": 2,
+                    "score": 3.6592
+                },
+                {
+                    "codigo_articulo": "KB-EVAL-016",
+                    "posicion": 3,
+                    "score": 2.9668
+                },
+                {
+                    "codigo_articulo": "KB-EVAL-007",
+                    "posicion": 4,
+                    "score": 3.3209
+                },
+                {
+                    "codigo_articulo": "KB-EVAL-012",
+                    "posicion": 5,
+                    "score": 1.6193
+                }
+            ],
+            "articulos_relevantes": [
+                "KB-EVAL-016",
+                "KB-EVAL-017"
+            ],
+            "puntos_clave": [
+                "reiniciar el servicio Spooler y limpiar la cola",
+                "verificar IP fija de la impresora con ping",
+                "reinstalar el puerto TCP/IP"
+            ],
+            "posible_causa": "La incidencia combina dos problemas: la impresora multifuncional de red está sin conexión por un inconveniente relacionado con su dirección IP fija y los trabajos quedan bloqueados debido a la cola de impresión atascada y al servicio Spooler detenido.",
+            "solucion_recomendada": "1. Verificar que la impresora esté encendida y conectada al cable de red. 2. Hacer ping a la dirección IP fija de la impresora. 3. Revisar la configuración de red de la impresora y reinstalar el puerto TCP/IP en los equipos. 4. Abrir services.msc y detener el servicio Spooler. 5. Eliminar los archivos temporales de la carpeta C:\\Windows\\System32\\spool\\PRINTERS. 6. Iniciar nuevamente el Spooler y reenviar la cola. 7. Verificar la conexión con la impresora y reenviar un trabajo de prueba.",
+            "articulos_relevantes_corpus": [
+                "KB-EVAL-017",
+                "KB-EVAL-016"
+            ],
+            "articulos_fuera_corpus": [],
+            "ultimo_intento": {
+                "intento": 1,
+                "id_evaluacion_rag": 28,
+                "estado": "exitosa",
+                "error_mensaje": null
+            }
+        },
+        {
+            "run_id": "u3-formal-reducido-2026-12-21",
+            "caso_id": "EVAL-030",
+            "metodo": "LLM_Sin_Contexto",
+            "repeticion": 1,
+            "intento": 1,
+            "intentos_realizados": 1,
+            "intentos_historial": [
+                {
+                    "intento": 1,
+                    "id_evaluacion_rag": 29,
+                    "estado": "exitosa",
+                    "error_mensaje": null
+                }
+            ],
+            "id_evaluacion_rag": 29,
+            "estado": "exitosa",
+            "error_mensaje": null,
+            "servicio_esperado": "SRV-IMP",
+            "categoria_esperada": "Atasco o Desconfiguración de Impresora",
+            "prioridad_esperada": "Crítica",
+            "dificultad": "dificil",
+            "servicio_sugerido": "Impresoras y Periféricos",
+            "categoria_sugerida": "Atasco o Desconfiguración de Impresora",
+            "prioridad_sugerida": "Alta",
+            "confianza": 85,
+            "tiempo_procesamiento_ms": 33462,
+            "tokens_entrada": 645,
+            "tokens_salida": 431,
+            "proveedor": "Google",
+            "modelo_utilizado": "gemini-helium",
+            "fuentes": [],
+            "fuentes_detalle": [],
+            "articulos_relevantes": [
+                "KB-EVAL-016",
+                "KB-EVAL-017"
+            ],
+            "puntos_clave": [
+                "reiniciar el servicio Spooler y limpiar la cola",
+                "verificar IP fija de la impresora con ping",
+                "reinstalar el puerto TCP/IP"
+            ],
+            "posible_causa": "El servicio de cola de impresión (Print Spooler) se ha detenido, posiblemente debido a trabajos corruptos o bloqueados en la cola, sumado a un problema de conectividad o cambio/conflicto en la dirección IP configurada para la impresora de red en el área de admisión.",
+            "solucion_recomendada": "1. En el equipo o servidor de impresión afectado, abrir la consola de servicios (services.msc), localizar el servicio 'Cola de impresión' (Print Spooler) y asegurarse de que esté detenido antes de limpiar la cola. 2. Navegar a la carpeta C:\\Windows\\System32\\spool\\PRINTERS y eliminar todos los archivos temporales de trabajos atascados. 3. Iniciar nuevamente el servicio 'Cola de impresión' y verificar que su tipo de inicio esté en Automático. 4. Verificar el estado físico y la conexión de red (cable Ethernet o Wi-Fi) de las impresoras multifuncionales del área de admisión y reiniciarlas. 5. Comprobar en el panel de cada impresora qué dirección IP tiene asignada y realizar una prueba de conectividad (ping) desde un equipo del área; si hubo cambio de IP, revisar la conectividad con el área de redes y valorar asignar una IP estática o reserva DHCP. 6. En las propiedades de cada impresora (Puerto TCP/IP estándar), validar o actualizar la dirección IP correspondiente para que coincida con la actual y desactivar la opción 'Usar impresora sin conexión' si estuviera marcada. 7. Enviar una página de prueba desde un equipo cliente para confirmar el restablecimiento del servicio en toda el área.",
+            "articulos_relevantes_corpus": [],
+            "articulos_fuera_corpus": [],
+            "ultimo_intento": {
+                "intento": 1,
+                "id_evaluacion_rag": 29,
+                "estado": "exitosa",
+                "error_mensaje": null
+            }
+        },
+        {
+            "run_id": "u3-formal-reducido-2026-12-21",
+            "caso_id": "EVAL-030",
+            "metodo": "Recuperacion_KB",
+            "repeticion": 1,
+            "intento": 1,
+            "intentos_realizados": 1,
+            "intentos_historial": [
+                {
+                    "intento": 1,
+                    "id_evaluacion_rag": 30,
+                    "estado": "exitosa",
+                    "error_mensaje": null
+                }
+            ],
+            "id_evaluacion_rag": 30,
+            "estado": "exitosa",
+            "error_mensaje": null,
+            "servicio_esperado": "SRV-IMP",
+            "categoria_esperada": "Atasco o Desconfiguración de Impresora",
+            "prioridad_esperada": "Crítica",
+            "dificultad": "dificil",
+            "servicio_sugerido": "Impresoras y Periféricos",
+            "categoria_sugerida": "Atasco o Desconfiguración de Impresora",
+            "prioridad_sugerida": null,
+            "confianza": null,
+            "tiempo_procesamiento_ms": 66,
+            "tokens_entrada": null,
+            "tokens_salida": null,
+            "proveedor": null,
+            "modelo_utilizado": null,
+            "fuentes": [
+                "KB-EVAL-017",
+                "KB-EVAL-018",
+                "KB-EVAL-016",
+                "KB-EVAL-007",
+                "KB-EVAL-012"
+            ],
+            "fuentes_detalle": [
+                {
+                    "codigo_articulo": "KB-EVAL-017",
+                    "posicion": 1,
+                    "score": 10.2427
+                },
+                {
+                    "codigo_articulo": "KB-EVAL-018",
+                    "posicion": 2,
+                    "score": 3.6592
+                },
+                {
+                    "codigo_articulo": "KB-EVAL-016",
+                    "posicion": 3,
+                    "score": 2.9668
+                },
+                {
+                    "codigo_articulo": "KB-EVAL-007",
+                    "posicion": 4,
+                    "score": 3.3209
+                },
+                {
+                    "codigo_articulo": "KB-EVAL-012",
+                    "posicion": 5,
+                    "score": 1.6193
+                }
+            ],
+            "articulos_relevantes": [
+                "KB-EVAL-016",
+                "KB-EVAL-017"
+            ],
+            "puntos_clave": [
+                "reiniciar el servicio Spooler y limpiar la cola",
+                "verificar IP fija de la impresora con ping",
+                "reinstalar el puerto TCP/IP"
+            ],
+            "posible_causa": "La impresora multifuncional de red aparece sin conexión en las computadoras del área y no responde; el equipo tiene asignada una dirección IP fija.",
+            "solucion_recomendada": "1. Verificar que la impresora esté encendida y conectada al cable de red.\n2. Hacer ping a la dirección IP fija de la impresora.\n3. Revisar la configuración de red de la impresora y reinstalar el puerto TCP/IP en los equipos.\n4. Reenviar un trabajo de prueba.",
+            "articulos_relevantes_corpus": [
+                "KB-EVAL-017",
+                "KB-EVAL-016"
+            ],
+            "articulos_fuera_corpus": [],
+            "ultimo_intento": {
+                "intento": 1,
+                "id_evaluacion_rag": 30,
+                "estado": "exitosa",
+                "error_mensaje": null
+            }
+        }
+    ]
+}

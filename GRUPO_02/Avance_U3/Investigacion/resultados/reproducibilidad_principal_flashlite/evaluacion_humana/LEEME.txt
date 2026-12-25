@@ -1,0 +1,13 @@
+Cuadernillo de evaluación humana — HelpDesk RAG U3
+====================================================
+
+1. El evaluador NO debe abrir «mapa_metodos.csv»: contiene el método real de cada ítem.
+2. Abra «cuadernillo_evaluacion.csv» con Excel/LibreOffice (UTF-8) y complete por fila:
+   evaluador, relevancia_1_5, fidelidad_1_5, utilidad_1_5 y observaciones.
+3. Escala 1–5 (ver docs/evaluacion/rubrica_evaluacion_humana.md):
+   1 = muy deficiente, 2 = deficiente, 3 = aceptable, 4 = bueno, 5 = excelente.
+4. Cada evaluador agrega una fila por ítem con su nombre o código (misma item_id).
+5. Guarde el CSV y ejecute:
+   php artisan rag:evaluacion-humana consolidar --hoja=<cuadernillo.csv> --mapa=mapa_metodos.csv
+
+La consolidación calcula promedios por método, distribución de puntajes y acuerdo entre evaluadores.

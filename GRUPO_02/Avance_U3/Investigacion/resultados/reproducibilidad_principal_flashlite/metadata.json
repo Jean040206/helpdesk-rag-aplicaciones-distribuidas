@@ -1,0 +1,11 @@
+{
+    "run_id": "u3-formal-reducido-flashlite-2026-12-21",
+    "generado_en": "2026-12-21T21:26:35-05:00",
+    "total_ejecuciones": 27,
+    "evaluaciones_en_resultados": 27,
+    "evaluaciones_en_bd": 27,
+    "prompts_exportados": 27,
+    "respuestas_exportadas": 27,
+    "cuadernillo_humano": "evaluacion_humana/cuadernillo_evaluacion.csv",
+    "advertencias": []
+}

@@ -1,0 +1,62 @@
+{
+    "run_id": "u3-formal-reducido-flashlite-2026-12-21",
+    "generado_en": "2026-12-21T21:26:35-05:00",
+    "dataset": {
+        "version": "1.0.0",
+        "corpus_version": "1.0.0",
+        "corpus_sha256": "c6ad7e514d045540c558482afb8355736f6969ba361f43f25ee8ecec355d4586",
+        "articulos_corpus": 18,
+        "casos_ejecutados": 9,
+        "casos_ids": [
+            "EVAL-001",
+            "EVAL-003",
+            "EVAL-007",
+            "EVAL-009",
+            "EVAL-012",
+            "EVAL-015",
+            "EVAL-017",
+            "EVAL-025",
+            "EVAL-030"
+        ]
+    },
+    "configuracion_experimento": {
+        "metodos": [
+            "Asistente_RAG",
+            "LLM_Sin_Contexto",
+            "Recuperacion_KB"
+        ],
+        "intentos_maximos": 1,
+        "espera_reintento_ms": 0,
+        "pausa_entre_llamadas_ms": 2500,
+        "repeticiones": 1,
+        "prompt_ciego": true,
+        "modelo_configurado": "gemini-3.5-flash-lite",
+        "modelo_respaldo": "gemini-3.5-flash",
+        "temperatura": 0.2,
+        "max_output_tokens": 2048,
+        "max_fuentes": 5,
+        "base_datos": "helpdesk_rag_eval_db",
+        "php_version": "8.5.12",
+        "laravel_version": "13.40.0"
+    },
+    "configuracion_entorno": {
+        "app_env": "local",
+        "timezone": "America/Lima",
+        "gemini_model": "gemini-4-hydrogen",
+        "gemini_fallback_model": "gemini-helium",
+        "gemini_temperature": 0.2,
+        "gemini_max_output_tokens": 2048,
+        "gemini_timeout": 45,
+        "gemini_base_url": "https://generativelanguage.googleapis.com/v1beta",
+        "gemini_api_key_presente": true,
+        "php_version": "8.5.12",
+        "laravel_version": "13.40.0",
+        "database_connection": "mysql",
+        "database_name": "helpdesk_rag_eval_db"
+    },
+    "hashes_dataset": {
+        "casos_v1.json": "e948e8a68f0011c22fd443c17ec899cd9aee087fc7d81f0b7d85b1e3d348ef63",
+        "corpus_v1.json": "c6ad7e514d045540c558482afb8355736f6969ba361f43f25ee8ecec355d4586"
+    },
+    "nota": "La API key de Gemini no se incluye en este paquete; se configura en .env del entorno de ejecución."
+}

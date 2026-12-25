@@ -1,0 +1,105 @@
+{
+    "generado_en": "2026-12-21T21:26:03-05:00",
+    "valido": true,
+    "estricto": true,
+    "archivo_resultados": "C:\\Users\\LENOVO\\UNS\\CICLO VI\\APLICACIONES DISTRIBUIDAS\\PRODUCTO\\GRUPO_02\\Avance_U3\\storage\\app\\private\\experimentos\\rag\\u3-formal-reducido-flashlite-2026-12-21\\resultados.json",
+    "run_id": "u3-formal-reducido-flashlite-2026-12-21",
+    "conteos": {
+        "esperadas": 27,
+        "observadas": 27,
+        "exitosas": 24,
+        "con_error": 3,
+        "por_metodo": {
+            "Asistente_RAG": {
+                "total": 9,
+                "exitosas": 9,
+                "errores": 0
+            },
+            "LLM_Sin_Contexto": {
+                "total": 9,
+                "exitosas": 6,
+                "errores": 3
+            },
+            "Recuperacion_KB": {
+                "total": 9,
+                "exitosas": 9,
+                "errores": 0
+            }
+        }
+    },
+    "verificaciones": [
+        {
+            "nombre": "dataset_versionado_y_manifiesto",
+            "estado": "ok",
+            "detalle": "Versiones, hash SHA-256 del corpus, artículos y casos del manifiesto contrastados contra el dataset versionado."
+        },
+        {
+            "nombre": "combinaciones_esperadas",
+            "estado": "ok",
+            "detalle": "Esperadas 27 (casos 9 × métodos 3 × repeticiones 1); observadas 27."
+        },
+        {
+            "nombre": "integridad_de_filas",
+            "estado": "ok",
+            "detalle": "Campos obligatorios, etiquetas contra el dataset, fuentes dentro del corpus, intentos e historial revisados en 27 filas."
+        },
+        {
+            "nombre": "resumen_manifiesto",
+            "estado": "ok",
+            "detalle": "Total general, totales por método, exitosas, errores, fuentes, tiempos, tokens y modelos recalculados desde las filas."
+        },
+        {
+            "nombre": "csv_coherente",
+            "estado": "ok",
+            "detalle": "Encabezado, cantidad de filas y valores de resultados.csv contrastados contra resultados.json."
+        },
+        {
+            "nombre": "metricas_coherentes",
+            "estado": "ok",
+            "detalle": "Métricas recalculadas con MetricasRagService (denominador = total de filas por método, incluidos errores) y contrastadas con metricas.json."
+        }
+    ],
+    "metricas": {
+        "Asistente_RAG": {
+            "total": 9,
+            "exitosas": 9,
+            "errores": 0,
+            "tasa_exito": 1,
+            "accuracy_servicio": 1,
+            "accuracy_categoria": 1,
+            "accuracy_prioridad": 0.2222,
+            "macro_f1_categoria": 1,
+            "precision_at_5": 0.2667,
+            "recall_at_5": 1,
+            "mrr": 1
+        },
+        "LLM_Sin_Contexto": {
+            "total": 9,
+            "exitosas": 6,
+            "errores": 3,
+            "tasa_exito": 0.6667,
+            "accuracy_servicio": 0.6667,
+            "accuracy_categoria": 0.6667,
+            "accuracy_prioridad": 0,
+            "macro_f1_categoria": 0.7222,
+            "precision_at_5": null,
+            "recall_at_5": null,
+            "mrr": null
+        },
+        "Recuperacion_KB": {
+            "total": 9,
+            "exitosas": 9,
+            "errores": 0,
+            "tasa_exito": 1,
+            "accuracy_servicio": 1,
+            "accuracy_categoria": 1,
+            "accuracy_prioridad": 0,
+            "macro_f1_categoria": 1,
+            "precision_at_5": 0.2667,
+            "recall_at_5": 1,
+            "mrr": 1
+        }
+    },
+    "errores": [],
+    "advertencias": []
+}

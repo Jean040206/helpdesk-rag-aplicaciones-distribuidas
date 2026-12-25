@@ -1,0 +1,379 @@
+{
+    "generado_en": "2026-12-21T21:26:35-05:00",
+    "archivo_fuente": "raw/resultados.json",
+    "run_id": "u3-formal-reducido-flashlite-2026-12-21",
+    "dataset": {
+        "version": "1.0.0",
+        "corpus_version": "1.0.0",
+        "corpus_sha256": "c6ad7e514d045540c558482afb8355736f6969ba361f43f25ee8ecec355d4586",
+        "articulos_corpus": 18,
+        "casos_ejecutados": 9,
+        "casos_ids": [
+            "EVAL-001",
+            "EVAL-003",
+            "EVAL-007",
+            "EVAL-009",
+            "EVAL-012",
+            "EVAL-015",
+            "EVAL-017",
+            "EVAL-025",
+            "EVAL-030"
+        ]
+    },
+    "configuracion": {
+        "metodos": [
+            "Asistente_RAG",
+            "LLM_Sin_Contexto",
+            "Recuperacion_KB"
+        ],
+        "intentos_maximos": 1,
+        "espera_reintento_ms": 0,
+        "pausa_entre_llamadas_ms": 2500,
+        "repeticiones": 1,
+        "prompt_ciego": true,
+        "modelo_configurado": "gemini-3.5-flash-lite",
+        "modelo_respaldo": "gemini-3.5-flash",
+        "temperatura": 0.2,
+        "max_output_tokens": 2048,
+        "max_fuentes": 5,
+        "base_datos": "helpdesk_rag_eval_db",
+        "php_version": "8.5.12",
+        "laravel_version": "13.40.0"
+    },
+    "definiciones": {
+        "k_recuperacion": 5,
+        "accuracy": "Proporción de predicciones correctas sobre el total de filas del método; los errores y valores nulos cuentan como incorrectos.",
+        "macro_f1": "Media aritmética del F1 por clase calculado sobre las clases presentes en la verdad de referencia.",
+        "precision_at_k": "Intersección entre los primeros k artículos recuperados y los relevantes, dividida entre k.",
+        "recall_at_k": "Intersección entre los primeros k artículos recuperados y los relevantes, dividida entre el número de relevantes.",
+        "mrr": "Media de 1/posición del primer artículo relevante recuperado (0 si no aparece).",
+        "normalizacion": "Las etiquetas se comparan sin distinguir mayúsculas ni espacios repetidos.",
+        "errores": "Las filas con estado distinto de «exitosa» cuentan como error y como predicción incorrecta."
+    },
+    "resumen": {
+        "total_ejecuciones": 27,
+        "metodos": [
+            "Asistente_RAG",
+            "LLM_Sin_Contexto",
+            "Recuperacion_KB"
+        ],
+        "por_metodo": {
+            "Asistente_RAG": {
+                "total": 9,
+                "exitosas": 9,
+                "errores": 0,
+                "tasa_exito": 1,
+                "tasa_error": 0,
+                "clasificacion": {
+                    "accuracy_servicio": 1,
+                    "accuracy_categoria": 1,
+                    "accuracy_prioridad": 0.2222,
+                    "macro_precision_categoria": 1,
+                    "macro_recall_categoria": 1,
+                    "macro_f1_categoria": 1,
+                    "f1_por_categoria": {
+                        "Acceso y Credenciales Incorrectas": {
+                            "tp": 2,
+                            "fp": 0,
+                            "fn": 0,
+                            "precision": 1,
+                            "recall": 1,
+                            "f1": 1
+                        },
+                        "Sincronización y Bloqueo de Correo": {
+                            "tp": 2,
+                            "fp": 0,
+                            "fn": 0,
+                            "precision": 1,
+                            "recall": 1,
+                            "f1": 1
+                        },
+                        "Caída de Conectividad / Sin Internet": {
+                            "tp": 2,
+                            "fp": 0,
+                            "fn": 0,
+                            "precision": 1,
+                            "recall": 1,
+                            "f1": 1
+                        },
+                        "Falla de Hardware / No Enciende": {
+                            "tp": 1,
+                            "fp": 0,
+                            "fn": 0,
+                            "precision": 1,
+                            "recall": 1,
+                            "f1": 1
+                        },
+                        "Instalación o Error de Software": {
+                            "tp": 1,
+                            "fp": 0,
+                            "fn": 0,
+                            "precision": 1,
+                            "recall": 1,
+                            "f1": 1
+                        },
+                        "Atasco o Desconfiguración de Impresora": {
+                            "tp": 1,
+                            "fp": 0,
+                            "fn": 0,
+                            "precision": 1,
+                            "recall": 1,
+                            "f1": 1
+                        }
+                    },
+                    "accuracy_por_dificultad": {
+                        "facil": {
+                            "total": 4,
+                            "accuracy_categoria": 1
+                        },
+                        "dificil": {
+                            "total": 4,
+                            "accuracy_categoria": 1
+                        },
+                        "media": {
+                            "total": 1,
+                            "accuracy_categoria": 1
+                        }
+                    }
+                },
+                "recuperacion": {
+                    "aplica": true,
+                    "k": 5,
+                    "precision_at_5": 0.2667,
+                    "recall_at_5": 1,
+                    "mrr": 1,
+                    "hit_at_1": 1,
+                    "hit_at_5": 1
+                },
+                "latencia_ms": {
+                    "media": 6614.56,
+                    "mediana": 7278,
+                    "p95": 10632,
+                    "min": 1958,
+                    "max": 10632
+                },
+                "tokens": {
+                    "entrada_total": 12723,
+                    "salida_total": 1989,
+                    "entrada_promedio": 1413.67,
+                    "salida_promedio": 221,
+                    "filas_con_tokens": 9
+                },
+                "confianza_promedio": 98.33,
+                "modelos": [
+                    "gemini-3.5-flash-lite"
+                ]
+            },
+            "LLM_Sin_Contexto": {
+                "total": 9,
+                "exitosas": 6,
+                "errores": 3,
+                "tasa_exito": 0.6667,
+                "tasa_error": 0.3333,
+                "clasificacion": {
+                    "accuracy_servicio": 0.6667,
+                    "accuracy_categoria": 0.6667,
+                    "accuracy_prioridad": 0,
+                    "macro_precision_categoria": 0.8333,
+                    "macro_recall_categoria": 0.6667,
+                    "macro_f1_categoria": 0.7222,
+                    "f1_por_categoria": {
+                        "Acceso y Credenciales Incorrectas": {
+                            "tp": 1,
+                            "fp": 0,
+                            "fn": 1,
+                            "precision": 1,
+                            "recall": 0.5,
+                            "f1": 0.6667
+                        },
+                        "Sincronización y Bloqueo de Correo": {
+                            "tp": 2,
+                            "fp": 0,
+                            "fn": 0,
+                            "precision": 1,
+                            "recall": 1,
+                            "f1": 1
+                        },
+                        "Caída de Conectividad / Sin Internet": {
+                            "tp": 1,
+                            "fp": 0,
+                            "fn": 1,
+                            "precision": 1,
+                            "recall": 0.5,
+                            "f1": 0.6667
+                        },
+                        "Falla de Hardware / No Enciende": {
+                            "tp": 0,
+                            "fp": 0,
+                            "fn": 1,
+                            "precision": 0,
+                            "recall": 0,
+                            "f1": 0
+                        },
+                        "Instalación o Error de Software": {
+                            "tp": 1,
+                            "fp": 0,
+                            "fn": 0,
+                            "precision": 1,
+                            "recall": 1,
+                            "f1": 1
+                        },
+                        "Atasco o Desconfiguración de Impresora": {
+                            "tp": 1,
+                            "fp": 0,
+                            "fn": 0,
+                            "precision": 1,
+                            "recall": 1,
+                            "f1": 1
+                        }
+                    },
+                    "accuracy_por_dificultad": {
+                        "facil": {
+                            "total": 4,
+                            "accuracy_categoria": 0.5
+                        },
+                        "dificil": {
+                            "total": 4,
+                            "accuracy_categoria": 0.75
+                        },
+                        "media": {
+                            "total": 1,
+                            "accuracy_categoria": 1
+                        }
+                    }
+                },
+                "recuperacion": {
+                    "aplica": false,
+                    "k": 5,
+                    "precision_at_5": null,
+                    "recall_at_5": null,
+                    "mrr": null,
+                    "hit_at_1": null,
+                    "hit_at_5": null
+                },
+                "latencia_ms": {
+                    "media": 23991.33,
+                    "mediana": 8278,
+                    "p95": 126988,
+                    "min": 2060,
+                    "max": 126988
+                },
+                "tokens": {
+                    "entrada_total": 3267,
+                    "salida_total": 1306,
+                    "entrada_promedio": 544.5,
+                    "salida_promedio": 217.67,
+                    "filas_con_tokens": 6
+                },
+                "confianza_promedio": 92.5,
+                "modelos": [
+                    "gemini-3.5-flash-lite"
+                ]
+            },
+            "Recuperacion_KB": {
+                "total": 9,
+                "exitosas": 9,
+                "errores": 0,
+                "tasa_exito": 1,
+                "tasa_error": 0,
+                "clasificacion": {
+                    "accuracy_servicio": 1,
+                    "accuracy_categoria": 1,
+                    "accuracy_prioridad": 0,
+                    "macro_precision_categoria": 1,
+                    "macro_recall_categoria": 1,
+                    "macro_f1_categoria": 1,
+                    "f1_por_categoria": {
+                        "Acceso y Credenciales Incorrectas": {
+                            "tp": 2,
+                            "fp": 0,
+                            "fn": 0,
+                            "precision": 1,
+                            "recall": 1,
+                            "f1": 1
+                        },
+                        "Sincronización y Bloqueo de Correo": {
+                            "tp": 2,
+                            "fp": 0,
+                            "fn": 0,
+                            "precision": 1,
+                            "recall": 1,
+                            "f1": 1
+                        },
+                        "Caída de Conectividad / Sin Internet": {
+                            "tp": 2,
+                            "fp": 0,
+                            "fn": 0,
+                            "precision": 1,
+                            "recall": 1,
+                            "f1": 1
+                        },
+                        "Falla de Hardware / No Enciende": {
+                            "tp": 1,
+                            "fp": 0,
+                            "fn": 0,
+                            "precision": 1,
+                            "recall": 1,
+                            "f1": 1
+                        },
+                        "Instalación o Error de Software": {
+                            "tp": 1,
+                            "fp": 0,
+                            "fn": 0,
+                            "precision": 1,
+                            "recall": 1,
+                            "f1": 1
+                        },
+                        "Atasco o Desconfiguración de Impresora": {
+                            "tp": 1,
+                            "fp": 0,
+                            "fn": 0,
+                            "precision": 1,
+                            "recall": 1,
+                            "f1": 1
+                        }
+                    },
+                    "accuracy_por_dificultad": {
+                        "facil": {
+                            "total": 4,
+                            "accuracy_categoria": 1
+                        },
+                        "dificil": {
+                            "total": 4,
+                            "accuracy_categoria": 1
+                        },
+                        "media": {
+                            "total": 1,
+                            "accuracy_categoria": 1
+                        }
+                    }
+                },
+                "recuperacion": {
+                    "aplica": true,
+                    "k": 5,
+                    "precision_at_5": 0.2667,
+                    "recall_at_5": 1,
+                    "mrr": 1,
+                    "hit_at_1": 1,
+                    "hit_at_5": 1
+                },
+                "latencia_ms": {
+                    "media": 55.44,
+                    "mediana": 52,
+                    "p95": 86,
+                    "min": 41,
+                    "max": 86
+                },
+                "tokens": {
+                    "entrada_total": 0,
+                    "salida_total": 0,
+                    "entrada_promedio": null,
+                    "salida_promedio": null,
+                    "filas_con_tokens": 0
+                },
+                "confianza_promedio": null,
+                "modelos": []
+            }
+        }
+    }
+}

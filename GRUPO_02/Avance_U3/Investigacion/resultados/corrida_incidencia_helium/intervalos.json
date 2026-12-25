@@ -1,0 +1,324 @@
+{
+    "run_id": "u3-formal-reducido-2026-12-21",
+    "archivo_fuente": "storage\\app\\private\\experimentos\\rag\\u3-formal-reducido-2026-12-21\\resultados.json",
+    "dataset": {
+        "version": "1.0.0",
+        "corpus_version": "1.0.0",
+        "corpus_sha256": "c6ad7e514d045540c558482afb8355736f6969ba361f43f25ee8ecec355d4586",
+        "articulos_corpus": 18,
+        "casos_ejecutados": 10,
+        "casos_ids": [
+            "EVAL-001",
+            "EVAL-003",
+            "EVAL-007",
+            "EVAL-009",
+            "EVAL-012",
+            "EVAL-015",
+            "EVAL-017",
+            "EVAL-025",
+            "EVAL-028",
+            "EVAL-030"
+        ]
+    },
+    "configuracion": {
+        "metodos": [
+            "Asistente_RAG",
+            "LLM_Sin_Contexto",
+            "Recuperacion_KB"
+        ],
+        "intentos_maximos": 1,
+        "espera_reintento_ms": 0,
+        "pausa_entre_llamadas_ms": 3000,
+        "repeticiones": 1,
+        "prompt_ciego": true,
+        "modelo_configurado": "gemini-helium",
+        "modelo_respaldo": "gemini-helium",
+        "temperatura": 0.2,
+        "max_output_tokens": 2048,
+        "max_fuentes": 5,
+        "base_datos": "helpdesk_rag_eval_db",
+        "php_version": "8.5.12",
+        "laravel_version": "13.40.0"
+    },
+    "metodo_intervalos": {
+        "proporciones": "Intervalo de Wilson al 95 % para proporciones (éxito, accuracy y hit).",
+        "medias": "Bootstrap percentil al 95 % con 10000 remuestras y semilla 20261221 para medias y diferencias pareadas por caso.",
+        "metricas_coincidentes": "metricas.json presente; los puntos estimados deben coincidir con el resumen de rag:metrics."
+    },
+    "resumen_por_metodo": {
+        "Asistente_RAG": {
+            "n": 10,
+            "tasa_exito": {
+                "estimacion": 0.1,
+                "ic95_inferior": 0.0179,
+                "ic95_superior": 0.4042
+            },
+            "accuracy_servicio": {
+                "estimacion": 0.1,
+                "ic95_inferior": 0.0179,
+                "ic95_superior": 0.4042
+            },
+            "accuracy_categoria": {
+                "estimacion": 0.1,
+                "ic95_inferior": 0.0179,
+                "ic95_superior": 0.4042
+            },
+            "accuracy_prioridad": {
+                "estimacion": 0,
+                "ic95_inferior": 0,
+                "ic95_superior": 0.2775
+            },
+            "precision_at_5_media_bootstrap": {
+                "estimacion": 0.26,
+                "ic95_inferior": 0.2,
+                "ic95_superior": 0.32
+            },
+            "recall_at_5_media_bootstrap": {
+                "estimacion": 1,
+                "ic95_inferior": 1,
+                "ic95_superior": 1
+            },
+            "mrr_media_bootstrap": {
+                "estimacion": 1,
+                "ic95_inferior": 1,
+                "ic95_superior": 1
+            },
+            "hit_at_1": {
+                "estimacion": 1,
+                "ic95_inferior": 0.7225,
+                "ic95_superior": 1
+            },
+            "hit_at_5": {
+                "estimacion": 1,
+                "ic95_inferior": 0.7225,
+                "ic95_superior": 1
+            },
+            "latencia_ms": {
+                "n": 10,
+                "media": 22797.9,
+                "mediana": 17387.5,
+                "min": 654,
+                "max": 45102
+            }
+        },
+        "LLM_Sin_Contexto": {
+            "n": 10,
+            "tasa_exito": {
+                "estimacion": 0.5,
+                "ic95_inferior": 0.2366,
+                "ic95_superior": 0.7634
+            },
+            "accuracy_servicio": {
+                "estimacion": 0.5,
+                "ic95_inferior": 0.2366,
+                "ic95_superior": 0.7634
+            },
+            "accuracy_categoria": {
+                "estimacion": 0.5,
+                "ic95_inferior": 0.2366,
+                "ic95_superior": 0.7634
+            },
+            "accuracy_prioridad": {
+                "estimacion": 0,
+                "ic95_inferior": 0,
+                "ic95_superior": 0.2775
+            },
+            "latencia_ms": {
+                "n": 10,
+                "media": 23804.1,
+                "mediana": 28750.5,
+                "min": 1158,
+                "max": 45360
+            }
+        },
+        "Recuperacion_KB": {
+            "n": 10,
+            "tasa_exito": {
+                "estimacion": 1,
+                "ic95_inferior": 0.7225,
+                "ic95_superior": 1
+            },
+            "accuracy_servicio": {
+                "estimacion": 1,
+                "ic95_inferior": 0.7225,
+                "ic95_superior": 1
+            },
+            "accuracy_categoria": {
+                "estimacion": 1,
+                "ic95_inferior": 0.7225,
+                "ic95_superior": 1
+            },
+            "accuracy_prioridad": {
+                "estimacion": 0,
+                "ic95_inferior": 0,
+                "ic95_superior": 0.2775
+            },
+            "precision_at_5_media_bootstrap": {
+                "estimacion": 0.26,
+                "ic95_inferior": 0.2,
+                "ic95_superior": 0.32
+            },
+            "recall_at_5_media_bootstrap": {
+                "estimacion": 1,
+                "ic95_inferior": 1,
+                "ic95_superior": 1
+            },
+            "mrr_media_bootstrap": {
+                "estimacion": 1,
+                "ic95_inferior": 1,
+                "ic95_superior": 1
+            },
+            "hit_at_1": {
+                "estimacion": 1,
+                "ic95_inferior": 0.7225,
+                "ic95_superior": 1
+            },
+            "hit_at_5": {
+                "estimacion": 1,
+                "ic95_inferior": 0.7225,
+                "ic95_superior": 1
+            },
+            "latencia_ms": {
+                "n": 10,
+                "media": 69.4,
+                "mediana": 68.5,
+                "min": 49,
+                "max": 87
+            }
+        }
+    },
+    "comparaciones_pareadas": [
+        {
+            "metodo_a": "Asistente_RAG",
+            "metodo_b": "LLM_Sin_Contexto",
+            "metrica": "acierto_categoria",
+            "n_pares": 10,
+            "diferencia_a_menos_b": {
+                "estimacion": -0.4,
+                "ic95_inferior": -0.7,
+                "ic95_superior": -0.1
+            }
+        },
+        {
+            "metodo_a": "Asistente_RAG",
+            "metodo_b": "LLM_Sin_Contexto",
+            "metrica": "acierto_servicio",
+            "n_pares": 10,
+            "diferencia_a_menos_b": {
+                "estimacion": -0.4,
+                "ic95_inferior": -0.7,
+                "ic95_superior": -0.1
+            }
+        },
+        {
+            "metodo_a": "Asistente_RAG",
+            "metodo_b": "LLM_Sin_Contexto",
+            "metrica": "acierto_prioridad",
+            "n_pares": 10,
+            "diferencia_a_menos_b": {
+                "estimacion": 0,
+                "ic95_inferior": 0,
+                "ic95_superior": 0
+            }
+        },
+        {
+            "metodo_a": "Asistente_RAG",
+            "metodo_b": "Recuperacion_KB",
+            "metrica": "acierto_categoria",
+            "n_pares": 10,
+            "diferencia_a_menos_b": {
+                "estimacion": -0.9,
+                "ic95_inferior": -1,
+                "ic95_superior": -0.7
+            }
+        },
+        {
+            "metodo_a": "Asistente_RAG",
+            "metodo_b": "Recuperacion_KB",
+            "metrica": "acierto_servicio",
+            "n_pares": 10,
+            "diferencia_a_menos_b": {
+                "estimacion": -0.9,
+                "ic95_inferior": -1,
+                "ic95_superior": -0.7
+            }
+        },
+        {
+            "metodo_a": "Asistente_RAG",
+            "metodo_b": "Recuperacion_KB",
+            "metrica": "acierto_prioridad",
+            "n_pares": 10,
+            "diferencia_a_menos_b": {
+                "estimacion": 0,
+                "ic95_inferior": 0,
+                "ic95_superior": 0
+            }
+        },
+        {
+            "metodo_a": "Asistente_RAG",
+            "metodo_b": "Recuperacion_KB",
+            "metrica": "precision_at_5",
+            "n_pares": 10,
+            "diferencia_a_menos_b": {
+                "estimacion": 0,
+                "ic95_inferior": 0,
+                "ic95_superior": 0
+            }
+        },
+        {
+            "metodo_a": "Asistente_RAG",
+            "metodo_b": "Recuperacion_KB",
+            "metrica": "recall_at_5",
+            "n_pares": 10,
+            "diferencia_a_menos_b": {
+                "estimacion": 0,
+                "ic95_inferior": 0,
+                "ic95_superior": 0
+            }
+        },
+        {
+            "metodo_a": "Asistente_RAG",
+            "metodo_b": "Recuperacion_KB",
+            "metrica": "mrr",
+            "n_pares": 10,
+            "diferencia_a_menos_b": {
+                "estimacion": 0,
+                "ic95_inferior": 0,
+                "ic95_superior": 0
+            }
+        },
+        {
+            "metodo_a": "LLM_Sin_Contexto",
+            "metodo_b": "Recuperacion_KB",
+            "metrica": "acierto_categoria",
+            "n_pares": 10,
+            "diferencia_a_menos_b": {
+                "estimacion": -0.5,
+                "ic95_inferior": -0.8,
+                "ic95_superior": -0.2
+            }
+        },
+        {
+            "metodo_a": "LLM_Sin_Contexto",
+            "metodo_b": "Recuperacion_KB",
+            "metrica": "acierto_servicio",
+            "n_pares": 10,
+            "diferencia_a_menos_b": {
+                "estimacion": -0.5,
+                "ic95_inferior": -0.8,
+                "ic95_superior": -0.2
+            }
+        },
+        {
+            "metodo_a": "LLM_Sin_Contexto",
+            "metodo_b": "Recuperacion_KB",
+            "metrica": "acierto_prioridad",
+            "n_pares": 10,
+            "diferencia_a_menos_b": {
+                "estimacion": 0,
+                "ic95_inferior": 0,
+                "ic95_superior": 0
+            }
+        }
+    ]
+}
