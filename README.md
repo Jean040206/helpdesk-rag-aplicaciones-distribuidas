@@ -3,7 +3,6 @@
 Repositorio local del proyecto **HelpDesk RAG: Plataforma web para gestión inteligente de tickets y soporte TI**, correspondiente al curso Aplicaciones Distribuidas I (Tercer Avance / Trabajo Final, Semana 16).
 
 **Sitio público U3:** <https://u3-helpdeskrag.infinityfree.me/login>  
-**Entrega final:** `PRODUCTO/Entregas/U3/` y copia limpia `PRODUCTO/Respaldos/despliegue/HelpDesRAG_ENTREGA_LIMPIA.zip`.
 
 ## Estructura
 
@@ -55,11 +54,4 @@ php artisan migrate:fresh --seed
 php artisan serve
 ```
 
-Abrir `http://127.0.0.1:8000`. Los usuarios sintéticos de demostración local (`@demo.test`, contraseña de demostración `123456`) están en el [README del Avance U3](Avance_U3/README.md). Para el sitio público, usar las cuentas por rol de `PRODUCTO/IMPORTANTE.txt` (privado). No versionar `.env` ni claves.
-
-## Protección de archivos históricos
-
-- `GRUPO_02/HelpDesRAG.zip` conserva su SHA-256 original `999D687E40C7694181073A4DF5962068A6C8D2D75CDF68DF56460041205FB04C` y no fue sobrescrito.
-- `GRUPO_02/HelpDesRAG/htdocs/` no fue editado, movido ni copiado a la entrega.
-- Los cambios preexistentes en el árbol de trabajo de `Avance_U2` no son de U3 y no se versionaron; el detalle histórico de U2 queda disponible en `Avance_U3/docs/historico_U2/`.
-- `AUDITORIA_K6` permanece intacto.
+Abrir `http://127.0.0.1:8000`. Los usuarios sintéticos de demostración local (`@demo.test`, contraseña de demostración `123456`)
