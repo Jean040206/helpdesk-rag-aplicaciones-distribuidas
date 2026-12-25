@@ -9,7 +9,7 @@ Repositorio local del proyecto **HelpDesk RAG: Plataforma web para gestión inte
 ```text
 GRUPO_02/
 ├── Avance_U1/   Prototipo funcional de la Semana 06 (PHP + PDO + MySQL)
-├── Avance_U2/   Evolución Laravel 13 para la Semana 11 (congelado)
+├── Avance_U2/   Evolución Laravel 13 para la Semana 11
 └── Avance_U3/   Producto final U3 (Laravel 13, documentación, artículo y sustentación)
 ```
 
