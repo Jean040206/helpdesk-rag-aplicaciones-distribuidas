@@ -34,7 +34,7 @@ GRUPO_02/
 
 - [README técnico del Avance U3](Avance_U3/README.md)
 - [Informe U3 (Markdown)](Avance_U3/docs/informe_u3.md) · [DOCX](Avance_U3/docs/Informe_U3_HelpDesk_RAG.docx) · [PDF](Avance_U3/docs/Informe_U3_HelpDesk_RAG.pdf)
-- [Artículo de investigación](Avance_U3/06_Investigacion/articulo.md) · [PDF](Avance_U3/06_Investigacion/HelpDeskRAG-ArticuloU3.pdf)
+- [Artículo de investigación](Avance_U3/06_Investigacion/HelpDeskRAG-ArticuloU3.pdf) · [PDF](Avance_U3/06_Investigacion/HelpDeskRAG-ArticuloU3.pdf)
 - [Arquitectura](Avance_U3/docs/arquitectura.md) · [ERD y diccionario](Avance_U3/docs/erd.md) · [Base de datos](Avance_U3/docs/base_de_datos.md)
 - [Seguridad](Avance_U3/docs/seguridad.md) · [Pruebas](Avance_U3/docs/pruebas.md) · [Trazabilidad](Avance_U3/docs/trazabilidad.md) · [Asistente RAG](Avance_U3/docs/asistente_rag.md)
 - [Manual técnico](Avance_U3/docs/manual_tecnico.md) · [Manual de usuario](Avance_U3/docs/manual_usuario.md) · [Despliegue](Avance_U3/docs/despliegue.md)
