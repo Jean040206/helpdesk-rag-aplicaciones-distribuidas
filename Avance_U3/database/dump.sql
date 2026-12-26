@@ -1,18 +1,17 @@
 -- =====================================================================
 -- HelpDesk RAG - Avance U3 (Semana 12)
--- HelpDesk RAG - Versión Producción
 -- Respaldo SQL consolidado de la base de datos (esquema + datos semilla)
 -- Motor: MySQL / MariaDB, InnoDB, utf8mb4 / utf8mb4_unicode_ci
--- Actualizado para despliegue en producción
+-- Generado desde helpdesk_rag_db_dumpcheck (migrate:fresh --seed) el 21/12/2026.
 --
 -- Restauración en una base nueva:
 --   mysql -u root -e "CREATE DATABASE helpdesk_rag_db_u3 CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci;"
 --   mysql -u root helpdesk_rag_db_u3 < database/dump.sql
 --
--- No contiene claves API ni logs
+-- No contiene claves API, logs ni datos personales; usuarios y datos son sintéticos.
 -- Las contraseñas se almacenan hasheadas (bcrypt) por los seeders.
 -- =====================================================================
-/*M!999999\- enable the sandbox mode */
+/*M!999999\- enable the sandbox mode */ 
 
 /*!40101 SET @OLD_CHARACTER_SET_CLIENT=@@CHARACTER_SET_CLIENT */;
 /*!40101 SET @OLD_CHARACTER_SET_RESULTS=@@CHARACTER_SET_RESULTS */;
@@ -117,7 +116,7 @@ LOCK TABLES `auditoria` WRITE;
 /*!40000 ALTER TABLE `auditoria` DISABLE KEYS */;
 INSERT INTO `auditoria` VALUES
 (1,1,'Tickets','REGISTRO_TICKET','Usuario registró el ticket TKT-2026-0001 (Sistemas Institucionales)','127.0.0.1',NULL,'2026-12-22 02:17:43'),
-(2,3,'Supervisión','ASIGNAR_TECNICO','Supervisor asignó TKT-2026-0001 al técnico Salinas Pinedo Carlos Yampier','127.0.0.1',NULL,'2026-12-22 02:17:43');
+(2,3,'Supervisión','ASIGNAR_TECNICO','Supervisor asignó TKT-2026-0001 al técnico Técnico Demo Uno','127.0.0.1',NULL,'2026-12-22 02:17:43');
 /*!40000 ALTER TABLE `auditoria` ENABLE KEYS */;
 UNLOCK TABLES;
 DROP TABLE IF EXISTS `base_conocimiento`;
@@ -356,7 +355,7 @@ LOCK TABLES `ticket_historial` WRITE;
 /*!40000 ALTER TABLE `ticket_historial` DISABLE KEYS */;
 INSERT INTO `ticket_historial` VALUES
 (1,1,NULL,1,1,'Creación inicial del ticket por el usuario solicitante','2026-12-22 02:17:43'),
-(2,1,1,2,3,'Asignado al técnico Salinas Pinedo Carlos Yampier por el supervisor','2026-12-22 02:17:43'),
+(2,1,1,2,3,'Asignado al técnico Técnico Demo Uno por el supervisor','2026-12-22 02:17:43'),
 (3,2,NULL,1,2,'Creación inicial del ticket por el usuario solicitante','2026-12-22 02:17:43'),
 (4,2,1,3,4,'Ticket en proceso de diagnóstico con apoyo de Base de Conocimiento','2026-12-22 02:17:43'),
 (5,3,NULL,1,1,'Creación inicial del ticket por el usuario solicitante','2026-12-22 02:17:43');
@@ -383,7 +382,7 @@ CREATE TABLE `ticket_seguimiento` (
 LOCK TABLES `ticket_seguimiento` WRITE;
 /*!40000 ALTER TABLE `ticket_seguimiento` DISABLE KEYS */;
 INSERT INTO `ticket_seguimiento` VALUES
-(1,1,3,'Ticket revisado por supervisión y asignado al técnico Salinas Pinedo Carlos Yampier por corresponder a Sistemas Institucionales.','Comentario','2026-12-22 02:17:43'),
+(1,1,3,'Ticket revisado por supervisión y asignado al Técnico Demo Uno por corresponder a Sistemas Institucionales.','Comentario','2026-12-22 02:17:43'),
 (2,2,4,'Se consultó el procedimiento KB-2026-002 en la base de conocimiento para desbloqueo de cuenta institucional.','Diagnostico','2026-12-22 02:17:43');
 /*!40000 ALTER TABLE `ticket_seguimiento` ENABLE KEYS */;
 UNLOCK TABLES;
@@ -460,12 +459,12 @@ CREATE TABLE `usuarios` (
 LOCK TABLES `usuarios` WRITE;
 /*!40000 ALTER TABLE `usuarios` DISABLE KEYS */;
 INSERT INTO `usuarios` VALUES
-(1,1,'0202414015','Flores Vásquez Walter Jeanpierre','0202414015@uns.edu.pe','$2y$12$K9przlXQEEKzeu7RvwQG9uAYvgLYoQPFs2xnj82BAlyiBltZEwZKy','Facultad de Ingeniería',NULL,1,'2026-12-22 02:17:40',NULL),
-(2,1,'0202414039','Prado Rímac Dastin Joel','0202414039@uns.edu.pe','$2y$12$jFJozqMb/2wE4ieuj0ePAOCRaQqFn3LqBwuIpLIwZE5aDLKHTdzbi','Dirección de Evaluación y Registro',NULL,1,'2026-12-22 02:17:41',NULL),
-(3,2,'0202414011','Chávez Huingo Luis Angel','0202414011@uns.edu.pe','$2y$12$T0ely0Z.ON.BwAEuRSAV4uqEbz3Bqux3N9P/dGABBDPnnZRzeNTeO','Oficina de Tecnologías de Información','Gestión de Servicios TI - ITIL',1,'2026-12-22 02:17:41',NULL),
-(4,3,'0202414047','Salinas Pinedo Carlos Yampier','0202414047@uns.edu.pe','PEGA_AQUI_EL_HASH_DE_D@A6aM7@qs_A)eM+','Soporte de Sistemas y Cuentas','Sistemas Institucionales y Correo',1,'2026-12-22 02:17:42',NULL),
-(5,3,'0202414050','Mendoza Paredes Diego Alonso','0202414050@uns.edu.pe','$2y$12$yVxKRcFRkoTKnN1jfioo.uhsDIcsC7973/80X3FL6a8daIZbFdobi','Unidad de Redes y Hardware','Redes, Conectividad e Impresoras',1,'2026-12-22 02:17:43',NULL),
-(6,4,'0202414032','Olortigue Gil Sander Sleyther','0202414032@uns.edu.pe','$2y$12$/B6eEDj29o01JlPnF3CZuOMuj7uMAr1WaFfXqV8YD2QoKmfbyC4jO','Oficina Central de TI','Administración de Plataforma',1,'2026-12-22 02:17:43',NULL);
+(1,1,'DOC-2026-01','Docente Demo (dato sintético)','docente.demo@demo.test','$2y$12$H1KfiiTwTPt56aq4RGrVTuAMkhCzdJjDAdFzJTnBAIh2pTmvuYmh.','Facultad de Ingeniería',NULL,1,'2026-12-22 02:17:40',NULL),
+(2,1,'ADM-2026-02','Registro Demo (dato sintético)','registro.demo@demo.test','$2y$12$ixrPOwGLOx5w/n1UwXHLMOYU2KjlDe54TIybeQACtO6Y4dTKYP6mq','Dirección de Evaluación y Registro',NULL,1,'2026-12-22 02:17:41',NULL),
+(3,2,'SUP-2026-01','Supervisor Demo (dato sintético)','supervisor.demo@demo.test','$2y$12$VbHXPjEjBRFsaxUkAx5uouWj6w4xHQLhavqPCJjG5Ivq4llFxzB4i','Oficina de Tecnologías de Información','Gestión de Servicios TI - ITIL',1,'2026-12-22 02:17:41',NULL),
+(4,3,'TEC-2026-01','Técnico Demo Uno (dato sintético)','tecnico1.demo@demo.test','$2y$12$z3Sz8bfRmon3hex2h4vTKOJZrHnKm/xoDWrw/I1wzUctXGc3555im','Soporte de Sistemas y Cuentas','Sistemas Institucionales y Correo',1,'2026-12-22 02:17:42',NULL),
+(5,3,'TEC-2026-02','Técnico Demo Dos (dato sintético)','tecnico2.demo@demo.test','$2y$12$3rZQh9OYFp5/5CwNX9HAKOiH4pgorTS4ZhHFlgNRJSUq5kpAS0ip2','Unidad de Redes y Hardware','Redes, Conectividad e Impresoras',1,'2026-12-22 02:17:43',NULL),
+(6,4,'ADM-2026-99','Administrador Demo (dato sintético)','admin.demo@demo.test','$2y$12$tM5CYV.60mr3VOWknbxOfex1hgTW5.xAdXXcD4qrRQP4hZvjSo7la','Oficina Central de TI','Administración de Plataforma',1,'2026-12-22 02:17:43',NULL);
 /*!40000 ALTER TABLE `usuarios` ENABLE KEYS */;
 UNLOCK TABLES;
 /*!40103 SET TIME_ZONE=@OLD_TIME_ZONE */;
