@@ -218,7 +218,7 @@ Corrida principal `u3-formal-reducido-flashlite-2026-12-21` (9 casos × 3 métod
 - La corrida de incidencia `u3-formal-reducido-2026-12-21` con `gemini-helium` (10 casos, 30 filas, 16 exitosas / 14 errores: 7 HTTP 503, 6 timeouts y 1 HTTP 429) se conserva como evidencia de la inestabilidad del proveedor y no como referencia de calidad.
 - **Limitaciones:** resultados exploratorios con n = 9, un modelo efectivo por corrida e intervalos de confianza amplios; la cuota gratuita de Gemini (20 solicitudes/día/modelo) impidió ampliar a 30 casos. No se afirma superioridad estadística. **No hay notas humanas reales**: los cuadernillos ciegos (24 y 16 ítems) están listos, pero no se simularon puntuaciones (GAP-03).
 
-Artefactos públicos (resultados, métricas, validación, intervalos, cuadernillos sin mapa, verificaciones de modelo y reproducibilidad sin `mapa_metodos.csv`): [`06_Investigacion/resultados/README.md`](06_Investigacion/resultados/README.md). Informe: [`docs/informe_u3.md`](docs/informe_u3.md). Artículo: [`06_Investigacion/articulo.md`](06_Investigacion/articulo.md).
+Artefactos públicos (resultados, métricas, validación, intervalos, cuadernillos sin mapa, verificaciones de modelo y reproducibilidad sin `mapa_metodos.csv`): [`06_Investigacion/resultados/README.md`](06_Investigacion/resultados/README.md). Informe: [`docs/HelpDesk_RAG_Informe_Final_Grupo02`](docs/HelpDesk_RAG_Informe_Final_Grupo02.pdf). Artículo: [`06_Investigacion/articulo.md`](06_Investigacion/HelpDeskRAG-ArticuloU3.pdf).
 
 ## Pruebas
 
@@ -299,8 +299,8 @@ Avance_U3/
 
 | Documento | Contenido |
 |---|---|
-| [`docs/informe_u3.md`](docs/informe_u3.md) · [DOCX](docs/Informe_U3_HelpDesk_RAG.docx) · [PDF](docs/Informe_U3_HelpDesk_RAG.pdf) | Informe del Tercer Avance (F0–F6). |
-| [`06_Investigacion/articulo.md`](06_Investigacion/articulo.md) · [PDF](06_Investigacion/articulo.pdf) | Artículo científico experimental y anexos de reproducción. |
+| [`docs/HelpDesk_RAG_Informe_Final_Grupo02`](docs/HelpDesk_RAG_Informe_Final_Grupo02.pdf) · [DOCX](docs/HelpDesk_RAG_Informe_Final_Grupo02.docx) · [PDF](docs/HelpDesk_RAG_Informe_Final_Grupo02.pdf) | Informe del Tercer Avance (F0–F6). |
+| [`06_Investigacion/articulo.md`](06_Investigacion/HelpDeskRAG-ArticuloU3.md) · [PDF](06_Investigacion/HelpDeskRAG-ArticuloU3.pdf) | Artículo científico experimental y anexos de reproducción. |
 | [`docs/arquitectura.md`](docs/arquitectura.md) | Arquitectura, capas, flujos, despliegue y decisiones. |
 | [`docs/erd.md`](docs/erd.md) · [`docs/base_de_datos.md`](docs/base_de_datos.md) | ERD, diccionario de datos, integridad, scripts SQL y validación. |
 | [`docs/seguridad.md`](docs/seguridad.md) | Controles, pruebas, OWASP y checklist de producción. |
